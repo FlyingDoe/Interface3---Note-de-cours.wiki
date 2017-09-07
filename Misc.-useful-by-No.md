@@ -42,7 +42,8 @@ public class Range{
     //il choisit Truc dans un menu déroulant (choix limités)  
 
 ```
-[Header("Paramètres")] // mettre un titre au milieu des listes de paramètres dans le GUI  
+[Header("Paramètres")] // mettre un titre 
+    // au milieu des listes de paramètres dans le GUI  
 [Tooltip("This variable does that")] //pour avoir une définition 
     //quand ton designer hover sur le nom de la variable  
 [HelpURL("")] //une adresse personnalisée pour le manuel de ta fonction perso  
