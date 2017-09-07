@@ -15,7 +15,8 @@ Faire un dot product entre la normale et la dir de la cam :
 
 dans `v2f vert(appdata v)`
 Transformer la direction locale de la normale en direction globale, calculer sa position dans le monde, et le vecteur normalisé entre le point du pixel et la caméra. Ensuite, multiplier la couleur par le produit scalaire de ces valeurs (on max avec 0 pour éviter les couleurs négatives)
-```float3 wNormal = mul(unity_ObjectToWorld, float4(v.normal.xyz, 0)).xyz;
+```
+float3 wNormal = mul(unity_ObjectToWorld, float4(v.normal.xyz, 0)).xyz;
 float3 wPos = mul(unity_ObjectToWorld, v.vertex).xyz;
 float3 wView = normalize(_WorldSpaceCameraPos - wPos);
 o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));
