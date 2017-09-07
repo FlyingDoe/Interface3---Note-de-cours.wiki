@@ -2,4 +2,3 @@
 
 ## Liens utiles
 - [Hello VR](https://codeshare.io/HelloVirtualReality)
-### Tutoriels
