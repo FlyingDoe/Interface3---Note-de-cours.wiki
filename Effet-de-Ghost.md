@@ -1,4 +1,4 @@
-Créer un *Unlit Shader*
+Créer un **Unlit Shader**.
 
 Ajouter des tags de transparence :
 ```
