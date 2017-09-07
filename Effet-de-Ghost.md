@@ -25,4 +25,6 @@ o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));
 ```
 
 Dans `fixed4 frag (v2f i)` multiplier `col` par `i.color` :
-``` fixed4 col = tex2D(_MainTex, i.uv) * i.color; ```
+```
+fixed4 col = tex2D(_MainTex, i.uv) * i.color;
+```
