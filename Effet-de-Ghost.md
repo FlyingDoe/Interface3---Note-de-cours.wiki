@@ -90,8 +90,32 @@ dans `struct v2f`
 enlever
 ```
 float4 color : COLOR0;
-					float4 vertex : SV_POSITION;
-					float3 wPos : TEXCOORD1; //
-					float3 wNoraml : TEXCOORD2; //
-					float3 wView : TEXCOORD3; //
-				};
+```
+et ajouter
+```
+float3 wPos : TEXCOORD1;
+float3 wNormal : TEXCOORD2;
+float3 wView : TEXCOORD3;
+```
+
+dans vert
+ajouter
+```
+o.wPos = wPos;
+o.wNormal = wNormal;
+o.wView = wView;
+```
+
+ensuite, transférer le calcul de modiulation et transparence du vert vers le frag.
+
+dans frag Remplacer
+`wPos` par `i.wPos`, `wNormal` par `i.wNormal`, `wView` par `i.wView`, et dans le calcul de la transparence, y normaliser ces vecteur :
+```
+float transparency = max(0, dot(normalize(i.wNormal), normalize(i.wView)));
+```
+
+`o.color` et `i.color` deviennent `float4 color` :
+```
+float4 color = _Color * float4(1,1,1, pow(transparency, _Ramp));
+```
+
