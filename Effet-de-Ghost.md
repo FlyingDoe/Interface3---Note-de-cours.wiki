@@ -7,8 +7,10 @@ Retirer toutes les lignes de codes contenant le mot "fog", car le shader sera se
 Optionnel : Ajouter une couleur semi transparente, et multiplier l’albédo par celle-ci.
 
 Dans la passe, définir le blend en alpha, et désactiver l'écriture dans le Z buffer
-```Blend SrcAlpha OneMinusSrcAlpha
-ZWrite Off```
+```
+Blend SrcAlpha OneMinusSrcAlpha
+ZWrite Off
+```
 => il fait un lerp entre backgroud et forground en fonction de l'alpha.
 
 Faire un dot product entre la normale et la dir de la cam :
