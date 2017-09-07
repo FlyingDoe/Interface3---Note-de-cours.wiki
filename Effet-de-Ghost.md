@@ -6,17 +6,18 @@ Ajouter des tags de transparence :
 Retirer toutes les lignes de codes contenant le mot "fog", car le shader sera self-émissif.
 Optionnel : Ajouter une couleur semi transparente, et multiplier l’albédo par celle-ci.
 
-Dans la passe, définir le blend en alpha
-```Blend SrcAlpha OneMinusSrcAlpha```
+Dans la passe, définir le blend en alpha, et désactiver l'écriture dans le Z buffer
+```Blend SrcAlpha OneMinusSrcAlpha
+ZWrite Off```
 => il fait un lerp entre backgroud et forground en fonction de l'alpha.
 
 Faire un dot product entre la normale et la dir de la cam :
 
 dans `v2f vert(appdata v)`
 Transformer la direction locale de la normale en direction globale, calculer sa position dans le monde, et le vecteur normalisé entre le point du pixel et la caméra. Ensuite, multiplier la couleur par le produit scalaire de ces valeurs (on max avec 0 pour éviter les couleurs négatives)
-```float3 wNormal = mul(unity_ObjectToWorld, v.normal).xyz;
+```float3 wNormal = mul(unity_ObjectToWorld, float4(v.normal.xyz, 0)).xyz;
 float3 wPos = mul(unity_ObjectToWorld, v.vertex).xyz;
-float3 wView = wPos - _WorldSpaceCameraPos;
+float3 wView = normalize(_WorldSpaceCameraPos - wPos);
 o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));
 ```
 
