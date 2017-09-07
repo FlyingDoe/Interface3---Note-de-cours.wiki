@@ -1,9 +1,9 @@
 shaders-02
 
 Edit>Project Settings > Graphics //changer le mode de rendu  
-	    - Rendering Path: Forward ou Deferred (le plus léger c'est quand même de baker en forward)  
-	    - (ne pas mettre de shadows à tout le monde, que si besoin. Et shadows on point light are way heavier than on directional lights)  
-	    - HDR Mode: FP16 c'est bien. (si on utilise le HDR, sur la caméra cocher "allow hdr"; si on utilise le deferred, sur la camera "allow MSAA" est inutile, parce qu'il ne sait pas le faire)  
+        - Rendering Path: Forward ou Deferred (le plus léger c'est quand même de baker en forward)  
+        - (ne pas mettre de shadows à tout le monde, que si besoin. Et shadows on point light are way heavier than on directional lights)  
+        - HDR Mode: FP16 c'est bien. (si on utilise le HDR, sur la caméra cocher "allow hdr"; si on utilise le deferred, sur la camera "allow MSAA" est inutile, parce qu'il ne sait pas le faire)  
 Edit>Project Settings>Graphics // changer les settings de qualité. On peut même supprimer certaines qualités  
 
 https://github.com/Unity-Technologies/PostProcessing // plein d'examples de shaders (sur le commun, dans "Ressources")  
