@@ -83,3 +83,15 @@ transparency *= abs(modulation);
 ```
 
 Mais, cela manque de précision, car c'est calculé par vertex, et pas par pixel. Nous allons donc tout envoyer vers le fragment shader.
+
+Mais pour faire tous ces calculs, nous avons besoin de 3 choses, à transférer du Vertex shader vers le fragment shader.
+
+dans `struct v2f`
+enlever
+```
+float4 color : COLOR0;
+					float4 vertex : SV_POSITION;
+					float3 wPos : TEXCOORD1; //
+					float3 wNoraml : TEXCOORD2; //
+					float3 wView : TEXCOORD3; //
+				};
