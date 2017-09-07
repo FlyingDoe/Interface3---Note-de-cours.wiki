@@ -1,16 +1,16 @@
-Debug.Log() // quand on lance le jeu les messages sont ignorés (je crois que ça prend quand même de la mémoire?
+Debug.Log() // quand on lance le jeu les messages sont ignorés (je crois que ça prend quand même de la mémoire?  
 print() // quand on lance le jeu en commandline, il met les print() ici; donc faire attention à ce qu'on y met.
 
-Invoke("script", float) // utiliser script après float secondes
+Invoke("script", float) // utiliser script après float secondes  
 InvokeRepeating("script", start, intervalle) // utiliser script après start secondes toutes les intervalle secondes
 
 quand on crée un objet, le mettre dans une liste statique; pour détruire tous les objets de ce type il suffit de parcourir la liste, au lieu d'utiliser Find qui est super lent
 
-design pattern: on a des problèmes qui reviennent tout le temps: se créer une biliothèque de leurs solutions
+design pattern: on a des problèmes qui reviennent tout le temps: se créer une biliothèque de leurs solutions  
 object pool: plutôt que de créer des objets et les détruire quand tu n'en as plus besoin, se créer une liste avec les objets, juste inutilisés pour l'instant. Quand on en a besoin, on va les chercher là.
 
-[Range(0,float.MaxValue)] // la valeur est toujours positive
-[SerializeField] // la ligne suivante est visible (et modifiable?) dans le GUI mais privée quand même pour les autres scripts
+[Range(0,float.MaxValue)] // la valeur est toujours positive  
+[SerializeField] // la ligne suivante est visible (et modifiable?) dans le GUI mais privée quand même pour les autres scripts  
 private float truc;
 
 
