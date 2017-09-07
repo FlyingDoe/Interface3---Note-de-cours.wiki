@@ -28,19 +28,15 @@ Qd on change params d'un mat, change sur toutes les instances de ce mat; donc po
 On sait changer une couleur rgb en hsv pour la modifier plus facilement mais ça prend du calcul à l'ordi.  
 
 https://docs.unity3d.com/Manual/SL-SurfaceShaders.html  
-[ExecuteInEditMode] // jouer le script même quand on n'est pas en mode Play (utile pour tester les trucs)  
+[ExecuteInEditMode] // jouer le script même quand on n'est pas en mode Play (utile pour tester les trucs)    
 
-catlikecoding.com/unity/tutorials/  
-alanzucconi.com/tutorials/  
-	//bons tutos unity  
+
+pour mettre du fog, l'activer both dans les paramètres de Lighting et dans le profil de postprocess sur la camera  
+https://github.com/SlightlyMad/VolumetricLights //effets de lumière volumétrique (visible: brouillard, rayons de soleil, lampe de poche...) (U probs should take a look at the code too)  
 	
+éviter de mettre des choix aux shaders (des if, while, stuff). ça peut ralentir à mort.  
+Le dynamic branching c'est le mal, (par pixel)  
+le static branching c'est ok. (par tex)  
 	
-	pour mettre du fog, l'activer both dans les paramètres de Lighting et dans le profil de postprocess sur la camera  
-	https://github.com/SlightlyMad/VolumetricLights //effets de lumière volumétrique (visible: brouillard, rayons de soleil, lampe de poche...) (U probs should take a look at the code too)  
-	
-	éviter de mettre des choix aux shaders (des if, while, stuff). ça peut ralentir à mort.  
-	Le dynamic branching c'est le mal, (par pixel)  
-	le static branching c'est ok. (par tex)  
-	
-	#pragma multi_compile // pour avoir plusieurs versions de la texture (genre pour les différentes versions des graphismes: rapide, bon, meilleur)  
+#pragma multi_compile // pour avoir plusieurs versions de la texture (genre pour les différentes versions des graphismes: rapide, bon, meilleur)  
 	
