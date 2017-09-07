@@ -17,7 +17,8 @@ Transformer la direction locale de la normale en direction globale, calculer sa 
 ```float3 wNormal = mul(unity_ObjectToWorld, v.normal).xyz;
 float3 wPos = mul(unity_ObjectToWorld, v.vertex).xyz;
 float3 wView = wPos - _WorldSpaceCameraPos;
-o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));```
+o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));
+```
 
 Dans `fixed4 frag (v2f i)` multiplier `col` par `i.color` :
 ``` fixed4 col = tex2D(_MainTex, i.uv) * i.color; ```
