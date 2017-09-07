@@ -1,5 +1,6 @@
 objets Light (lumière):
-type: Directional (seule la rotation de la lampe compte; imite le soleil)
+type: 
+- Directional (seule la rotation de la lampe compte; imite le soleil)
 - Point (seule la position compte; imite une ampoule parfaite)
 - Spot (position et rotation comptent)
 - area (position, rotation, et taille comptent)
