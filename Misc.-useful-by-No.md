@@ -61,12 +61,12 @@ dans le menu principal:
 ***
 
 
-repositionner la caméra facilement:
+repositionner la caméra facilement:  
 on se positionne comme il faut; sélectionne la caméra, GameObject > Align with view
 
 réflexion: rappel: créer une réflexion probe ou ça ne marche pas
 
-NavMesh: rappel: 
+NavMesh: rappel:  
 	- pour générer le NavMesh, Window>Navigation (onglet Bake, bouton Bake une fois qu'on a tout paramétré; il faut que tout le sol et les obstacles soient sélectionnés)
 	- Mettre les objets dont est composé le navmesh en static.
 		- soit en haut à droite dans l'inspecteur de l'objet
