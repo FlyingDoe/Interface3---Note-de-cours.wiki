@@ -1,9 +1,9 @@
 Pour faire du fog :
 
 ## Le plus facile
-1 se mettre en differed
-2 ça sera du post processing (cocher "Fog")
-3 Ajuster les réglage dans les options de Lighting
+1. se mettre en differed
+2. ça sera du post processing (cocher "Fog")
+3. Ajuster les réglage dans les options de Lighting
 
 Attention, le fog peut ignorer le skybox... à regler en fct du type de jeu. Penser à mettre des imposteur pour donner le change.
 
