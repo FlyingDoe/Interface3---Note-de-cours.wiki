@@ -20,6 +20,11 @@ Dans `struct appdata` ajouter :
 float4 normal : NORMAL;
 ```
 
+Dans `struct v2f` ajouter : 
+```
+float4 color : COLOR0;
+```
+
 Faire un dot product entre la normale et la dir de la cam :
 
 dans `v2f vert(appdata v)`
