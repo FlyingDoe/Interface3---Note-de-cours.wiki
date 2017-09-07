@@ -49,9 +49,9 @@ o.color = _Color * float4(1,1,1, pow(transparency, _Ramp));
 ***
 Ok, c'est déjà plus joli ! Et si on veut juste l'effet inverse, mais sans refaire tout un Shader ?
 
-On ajoute en propriété `_Style` qui sera une énumération :
+On ajoute en propriété `_Style` qui sera une énumération de mots-clef :
 ```
-[KeywordEnum(Normal, Inverted)] _Style("Style", Float) =0
+[KeywordEnum(Normal, Inverted)] _Style("Style", Float) = 0
 ```
 
 on ajoute un `#pragma` pour indiquer l'importance des mots-clef :
