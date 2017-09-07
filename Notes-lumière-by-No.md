@@ -1,12 +1,12 @@
-objets Light (lumière): 
+objets Light (lumière):
 type: Directional (seule la rotation de la lampe compte; imite le soleil)
-	Point (seule la position compte; imite une ampoule parfaite)
-	Spot (position et rotation comptent)
-	area (position, rotation, et taille comptent)
+- Point (seule la position compte; imite une ampoule parfaite)
+- Spot (position et rotation comptent)
+- area (position, rotation, et taille comptent)
 
-soft shadows: ombres un peu floues, demandent plus de ressources
-hard shadows: ombres nettes, plus économes.
-no shadows: encore plus économe.
+* soft shadows: ombres un peu floues, demandent plus de ressources
+* hard shadows: ombres nettes, plus économes.
+* no shadows: encore plus économe.
 
 cookie: avoir une forme sur notre lumière (genre le bat signal)
 (Unity Version 5.6.0f3: window>lighting>Scene>Other Settings>Spot Cookie)
@@ -16,8 +16,8 @@ window>lighting>Scene>environment
 la Sun Source est la lumière qui va changer le fond (la skybox) quand elle change
 
 source: gradient: la sky colour est la couleur réfléchie sur ce qui est pas-éclairé par le haut.
-Equator color est la couleur des faces à l'ombre qui pointent vers les côtés
-Ground color est pour celles qui regardent vers le bas.
+- Equator color est la couleur des faces à l'ombre qui pointent vers les côtés
+- Ground color est pour celles qui regardent vers le bas.
 
 window>lighting>Scene:
 (Unity Version 5.6.0f3: window>lighting>Scene>Other Settings)
