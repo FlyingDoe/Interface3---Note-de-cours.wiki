@@ -24,3 +24,14 @@ window>lighting>Scene:
 Fog (si on met du fog, il n'y aura pas de détails loin de la caméra: utilise moins de ressources)
 
 Si tu as mis ta lampe en Baking: baked (v5.6: Mode: baked) et tes objets éclairés en Static (cocher la case juste à droite du nom de l'objet dans l'inspecteur); ensuite Window>Lighting>Object>Baking: baked ; puis Build (v5.6: Window>Lighting>Object Maps>Generate Lighting), il précalcule le lightmapping: économise des ressources (au lieu de recalculer la lumière à chaque frame, il leur colle une image dessus où il a peint de fausses ombres; mais du coup les ombres ne bougent pas, donc si genre la nuit tombe, et le soleil bouge mais pas les ombres, ça pue)
+
+
+***
+
+unity light 2
+
+mettre ses trucs en statique si on veut qu'ils reflètent les autres objets (si leur materiaux ont de la réflexion); aussi, avoir un objet qui porte un "Reflexion Probe"; les objets reflètent les autres objets dans la zone définie par la reflexion probe.
+mais du coup les reflets ne bougent pas. Ou alors c'est hyyyyyyyyyper lent à calculer.
+
+Une solution: tu prends un texture (dans le navigateur de fichiers: Create> Render Texture); mettre la texture sur une caméra (Inspector>Camera>Target Texture), puis la cliquer-glisser sur notre objet qui doit être réfléchissant; et pouf il est réfléchissant maintenant. Faire que la caméra soit en face de l'objet miroir (et puis tester de la bouger pour voir ce que ça donne) C'est hyper rapide (c'est juste une image après tout) et ça marche bien.
+
