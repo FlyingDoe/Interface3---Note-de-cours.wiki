@@ -23,9 +23,9 @@ Reset() //appelé dès qu'on crée le script ou le remet à zéro
 
 [System.Serializable] // la ligne suivante sera dans son propre petit menu défilant tout propre dans le GUI  
 public class Range{  
-	public float axeX;  
-	public float axeY;  
-	public float axeZ;  
+    public float axeX;  
+    public float axeY;  
+    public float axeZ;  
 }  
 
 public enum Truc {"Test", "Essai", "Va chier"}; //maintenant le designer il choisit Truc dans un menu déroulant (choix limités)  
@@ -50,12 +50,12 @@ DoingSomeStuff();
 
 exo:  
 un joueur a   
-	une vie de 0 à 100 (pendant le jeu, si tombe à 0, détruire l'objet)  
-	un nom (si vide, aléatoire)  
-	un sexe (enum)  
-	un bouton "nom aléatoire"  
+    une vie de 0 à 100 (pendant le jeu, si tombe à 0, détruire l'objet)  
+    un nom (si vide, aléatoire)  
+    un sexe (enum)  
+    un bouton "nom aléatoire"  
 dans le menu principal:  
-	raccourci pour créer un perso (objet vide avec un script de vie)  
+    raccourci pour créer un perso (objet vide avec un script de vie)  
 
 
 ***
@@ -67,16 +67,16 @@ on se positionne comme il faut; sélectionne la caméra, GameObject > Align with
 réflexion: rappel: créer une réflexion probe ou ça ne marche pas  
 
 NavMesh: rappel:    
-	- pour générer le NavMesh, Window>Navigation (onglet Bake, bouton Bake une fois qu'on a tout paramétré; il faut que tout le sol et les obstacles soient sélectionnés)  
-	- Mettre les objets dont est composé le navmesh en static.  
-		* soit en haut à droite dans l'inspecteur de l'objet  
-		* soit dans l'onglet Navigation > Object > Navigation Static  
-	- mettre un NavMeshAgent au perso contraint par le navmesh.  
-	- pour utiliser un NavMeshAgent dans un script, on a besoin de "using UnityEngine.AI" (possiblement que dans la version la plus récente de unity)  
-	- NavMeshAgent.SetDestination(targetObject.transform.position);  
+    - pour générer le NavMesh, Window>Navigation (onglet Bake, bouton Bake une fois qu'on a tout paramétré; il faut que tout le sol et les obstacles soient sélectionnés)  
+    - Mettre les objets dont est composé le navmesh en static.  
+        - soit en haut à droite dans l'inspecteur de l'objet  
+        - soit dans l'onglet Navigation > Object > Navigation Static  
+    - mettre un NavMeshAgent au perso contraint par le navmesh.  
+    - pour utiliser un NavMeshAgent dans un script, on a besoin de "using UnityEngine.AI" (possiblement que dans la version la plus récente de unity)  
+    - NavMeshAgent.SetDestination(targetObject.transform.position);  
 
 	
 exos faits aujourd'hui:  
-	- faire une boule réfléchissante  
-	- faire un plan qui sert de mirroir sans utiliser de réflexion (il faut utiliser une RenderTexture et une deuxième caméra)  
-	- faire une balle qui patrouille entre différents points (choisis aléatoirement parmi une liste).  
+    - faire une boule réfléchissante  
+    - faire un plan qui sert de mirroir sans utiliser de réflexion (il faut utiliser une RenderTexture et une deuxième caméra)  
+    - faire une balle qui patrouille entre différents points (choisis aléatoirement parmi une liste).  
