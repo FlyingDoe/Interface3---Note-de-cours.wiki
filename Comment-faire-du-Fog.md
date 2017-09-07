@@ -1,7 +1,7 @@
 Pour faire du fog :
 
 ## Le plus facile
-1. se mettre en differed
+1. se mettre en diferred (File -> Project settings -> Graphics -> Rendering path -> Deferred)
 2. ça sera du post processing (cocher "Fog")
 3. Ajuster les réglage dans les options de Lighting
 
