@@ -16,7 +16,8 @@ cookie: avoir une forme sur notre lumière (genre le bat signal)
 window>lighting>Scene>environment
 la Sun Source est la lumière qui va changer le fond (la skybox) quand elle change
 
-source: gradient: la sky colour est la couleur réfléchie sur ce qui est pas-éclairé par le haut.
+source: gradient: 
+- la sky colour est la couleur réfléchie sur ce qui est pas-éclairé par le haut.
 - Equator color est la couleur des faces à l'ombre qui pointent vers les côtés
 - Ground color est pour celles qui regardent vers le bas.
 
