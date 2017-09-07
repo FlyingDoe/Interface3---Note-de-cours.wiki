@@ -17,7 +17,8 @@ private float truc;
 ```
 
 ```
-OnValidate() //quand on tape Enter dans le GUI, genre quand on a défini une valeur, il DoStuff 
+OnValidate() //quand on tape Enter dans le GUI, 
+    // genre quand on a défini une valeur, il DoStuff 
     //- genre pour le remettre à 0 s'il était plus petit  
 {  
 DoStuff();  
@@ -28,7 +29,8 @@ DoStuff();
 `Reset()` //appelé dès qu'on crée le script ou le remet à zéro  
 
 ```
-[System.Serializable] // la ligne suivante sera dans son propre petit menu défilant tout propre dans le GUI  
+[System.Serializable] // la ligne suivante sera 
+    // dans son propre petit menu défilant tout propre dans le GUI  
 public class Range{  
     public float axeX;  
     public float axeY;  
@@ -36,11 +38,13 @@ public class Range{
 }  
 ```
 
-`public enum Truc {"Test", "Essai", "Va chier"};` //maintenant le designer il choisit Truc dans un menu déroulant (choix limités)  
+`public enum Truc {"Test", "Essai", "Va chier"};` //maintenant le designer 
+    //il choisit Truc dans un menu déroulant (choix limités)  
 
 ```
 [Header("Paramètres")] // mettre un titre au milieu des listes de paramètres dans le GUI  
-[Tooltip("This variable does that")] //pour avoir une définition quand ton designer hover sur le nom de la variable  
+[Tooltip("This variable does that")] //pour avoir une définition 
+    //quand ton designer hover sur le nom de la variable  
 [HelpURL("")] //une adresse personnalisée pour le manuel de ta fonction perso  
 ```
 
@@ -52,7 +56,8 @@ parfois on a un message d'erreur parce qu'on n'a pas mis le script dans le fichi
 //il y a des objets/propriétés de type TextArea. Pour avoir plusieurs lignes personnalisables dans le GUI du script  
 
 ```
-[MenuItem("Test/Truc/Chose _%&c")] // crée un bouton dans le menu de unity (à côté de File, Edit, etc.), 
+[MenuItem("Test/Truc/Chose _%&c")] // crée un bouton dans le menu de unity 
+    // (à côté de File, Edit, etc.), 
     //qui exécute DoStuff(); si ctrlAltC n'est pas déjà utilisé ailleurs, 
     // alors ça devient le raccourci pour cette fonction  
 public static void DoStuff(){  
