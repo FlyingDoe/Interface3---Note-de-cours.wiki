@@ -32,6 +32,7 @@ fixed4 col = tex2D(_MainTex, i.uv) * i.color;
 ```
 
 ***
+
 Maintenant ça fonctionne, mais pour l'instant, l'interpolation est linéaire. Pour que cela soit plus joli, un autre type d'interpolation serait plus adapté. Nous allons donc utiliser la fonction power `pow` avec un exposant allant de 0 à +∞ (= montée extrêmement soudaine) (1 = linéaire).
 
 Nous rajoutons donc le float `_Ramp` dans les propriétés :
@@ -44,3 +45,24 @@ Nous calculons ensuite `transparency` et modifions `o.color` dans `v2f vert(appd
 float transparency = max(0, dot(wNormal, wView));
 o.color = _Color * float4(1,1,1, pow(transparency, _Ramp));
 ```
+
+***
+Ok, c'est déjà plus joli ! Et si on veut juste l'effet inverse, mais sans refaire tout un Shader ?
+
+On ajoute en propriété `_Style` qui sera une énumération :
+```
+[KeywordEnum(Normal, Inverted)] _Style("Style", Float) =0
+```
+
+on ajoute un `#pragma` pour indiquer l'importance des mots-clef :
+```
+#pragma multi_compile _STYLE_NORMAL _STYLE_INVERTED
+```
+
+Enfin on inverse la transparence dans le cas où le mot clef Inverted est sélectionné :
+```
+#if _STYLE_INVERTED
+transparency = 1.0f - transparency;
+#endif
+```
+Et paf !
