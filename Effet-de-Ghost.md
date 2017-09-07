@@ -15,6 +15,11 @@ ZWrite Off
 ```
 => il fait un lerp entre backgroud et forground en fonction de l'alpha.
 
+Dans `struct appdata` ajouter : 
+```
+float4 normal : NORMAL;
+```
+
 Faire un dot product entre la normale et la dir de la cam :
 
 dans `v2f vert(appdata v)`
