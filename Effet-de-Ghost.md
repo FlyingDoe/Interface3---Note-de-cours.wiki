@@ -1,7 +1,9 @@
 Créer un *Unlit Shader*
 
 Ajouter des tags de transparence :
-```Tags { "RenderType"="Transparent" "Queue"="Transparent" }```
+```
+Tags { "RenderType"="Transparent" "Queue"="Transparent" }
+```
 
 Retirer toutes les lignes de codes contenant le mot "fog", car le shader sera self-émissif.
 Optionnel : Ajouter une couleur semi transparente, et multiplier l’albédo par celle-ci.
@@ -27,4 +29,18 @@ o.color = _Color * float4(1,1,1, max(0.0, dot(wNormal, wView)));
 Dans `fixed4 frag (v2f i)` multiplier `col` par `i.color` :
 ```
 fixed4 col = tex2D(_MainTex, i.uv) * i.color;
+```
+
+***
+Maintenant ça fonctionne, mais pour l'instant, l'interpolation est linéaire. Pour que cela soit plus joli, un autre type d'interpolation serait plus adapté. Nous allons donc utiliser la fonction power `pow` avec un exposant allant de 0 à +∞ (= montée extrêmement soudaine) (1 = linéaire).
+
+Nous rajoutons donc le float `_Ramp` dans les propriétés :
+```
+_Ramp ("Ramp", Range(0, 10)) = 1
+```
+
+Nous calculons ensuite `transparency` et modifions `o.color` dans `v2f vert(appdata v)`
+```
+float transparency = max(0, dot(wNormal, wView));
+o.color = _Color * float4(1,1,1, pow(transparency, _Ramp));
 ```
