@@ -59,10 +59,27 @@ on ajoute un `#pragma` pour indiquer l'importance des mots-clef :
 #pragma multi_compile _STYLE_NORMAL _STYLE_INVERTED
 ```
 
-Enfin on inverse la transparence dans le cas où le mot clef Inverted est sélectionné :
+Enfin dans `v2f vert(appdata v)` on inverse la transparence dans le cas où le mot clef Inverted est sélectionné :
 ```
 #if _STYLE_INVERTED
 transparency = 1.0f - transparency;
 #endif
 ```
 Et paf !
+
+***
+
+Ajoutons maintenant un effet d'hologramme, dépendant de la position dans le monde et le temps.
+
+On ajoute la propriété `_CycleSpeed`
+```
+_CycleSpeed ("Speed", Range(0, 20)) = 3
+```
+
+Ensuite, dans `v2f vert(appdata v)`, nous ajoutons une modulation, que nous appliquons sur `transparency ` :
+```
+float modulation = sin((wPos.y + _Time.y) * _CycleSpeed);
+transparency *= abs(modulation);
+```
+
+Mais, cela manque de précision, car c'est calculé par vertex, et pas par pixel. Nous allons donc tout envoyer vers le fragment shader.
