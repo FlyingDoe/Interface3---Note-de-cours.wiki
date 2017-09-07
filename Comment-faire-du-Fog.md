@@ -1,4 +1,4 @@
-# Pour faire du fog :
+Pour faire du fog :
 
 ## Le plus facile
 1 se mettre en differed
