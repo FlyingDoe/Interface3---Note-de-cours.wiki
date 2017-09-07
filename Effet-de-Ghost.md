@@ -98,7 +98,7 @@ float3 wNormal : TEXCOORD2;
 float3 wView : TEXCOORD3;
 ```
 
-dans vert
+dans `v2f vert(appdata v)`
 ajouter
 ```
 o.wPos = wPos;
@@ -106,9 +106,9 @@ o.wNormal = wNormal;
 o.wView = wView;
 ```
 
-ensuite, transférer le calcul de modiulation et transparence du vert vers le frag.
+ensuite, transférer le calcul de modiulation et transparence de `v2f vert(appdata v)` vers `fixed4 frag (v2f i)`.
 
-dans frag Remplacer
+dans `fixed4 frag (v2f i)` remplacer
 `wPos` par `i.wPos`, `wNormal` par `i.wNormal`, `wView` par `i.wView`, et dans le calcul de la transparence, y normaliser ces vecteur :
 ```
 float transparency = max(0, dot(normalize(i.wNormal), normalize(i.wView)));
@@ -119,3 +119,6 @@ float transparency = max(0, dot(normalize(i.wNormal), normalize(i.wView)));
 float4 color = _Color * float4(1,1,1, pow(transparency, _Ramp));
 ```
 
+Il est possible de modifier l'effet en plaçant la `modulation` de la transparence avant ou après l’inversion.
+
+VOILA. **FINI**.
