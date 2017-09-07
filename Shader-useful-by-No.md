@@ -22,7 +22,7 @@ PostProcessinProfile:
 	    - Vignette: pas cher. Contours sombres. ou texture crade et noir sombre. Ou texture et watermark au milieu de l'écran. (cool pour quand tu te fais taper pex)  
 	
 	
-btw le langage des shaders s'appelle hsls
+btw le langage des shaders s'appelle hsls  
 
 Qd on change params d'un mat, change sur toutes les instances de ce mat; donc pour chaque obj instancié il faut explicitement (on start) instancier une nouvelle copie du matériau (avec un nom différent probs)
 On sait changer une couleur rgb en hsv pour la modifier plus facilement mais ça prend du calcul à l'ordi.  
