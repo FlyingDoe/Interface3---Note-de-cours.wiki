@@ -6,3 +6,4 @@ Cela donnera une impression de halo autour de l'objet. Si le rendu est noir cela
 
 ### Ressources
 [script de camera](https://github.com/FlyingDoe/Interface3---Note-de-cours/blob/master/Shaders/SimplePostEffect.cs)
+[script de shader Contour Toon](https://github.com/FlyingDoe/Interface3---Note-de-cours/blob/master/Shaders/mat_ToonShader.shader)
