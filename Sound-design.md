@@ -11,7 +11,6 @@
 
 ISIB 
 [Rue Royale 150,
-
 1000 Bruxelles](https://www.google.be/maps/place/Rue+Royale+150,+1000+Bruxelles/@50.8504903,4.3657228,123a,35y,266.4h,45t/data=!3m1!1e3!4m5!3m4!1s0x47c3c37e8c1ae4c3:0xc3a3fe0388b3ff34!8m2!3d50.8505269!4d4.3642391)
 (STIB arrêt Congrès)
 
@@ -44,7 +43,7 @@ En théorie, 2 x plus fort, c'est 6 dB (= pression du son 2 x plus forte). Mais 
 
 
 Le son est une onde,
-
 - période t
 - amplitude A
-- fréquence = 1/t
+- fréquence = 1/t Hz (1 Hertz = 1 battement / seconde)
+Les fréquence audible vont +/- de 50 Hz 20 000 Hz. La fréquence maximum baisse pour chacun avec l'âge.
