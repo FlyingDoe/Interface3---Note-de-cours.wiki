@@ -26,3 +26,11 @@ On sera divisée en 6 groupes de 2 ou 3 personnes.
 
 # Aspect théorique
 
+## La physique du son
+Le son, c'est une vibration se déplaçant dans la matière, c'est à dire un changement de pression. Le son ne peut pas se propager sans support matériel (air, eau, métal, etc.).
+
+### Onde et volume.
+L'unité de mesure du volume sonore est le décibel (dB). Le volume se calcule par un rapport de pression entre le seuil d'audibilité (0 db) et le son perçu, sur une échelle logarithmique.
+
+![échelle de dB](http://staloa.free.fr/images/bruit.jpg)
+
