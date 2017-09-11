@@ -26,6 +26,13 @@ Amener des objets dont on souhaite capter le son (outils, instruments, jouets, e
 On sera divisée en 6 groupes de 2 ou 3 personnes.
 
 
+4 activités
+
+1) instru log
+2) intru acoust
+3) ?
+4) ?
+
 # Aspect théorique
 
 ## La physique du son
@@ -136,4 +143,4 @@ Création de sons de manière digitale.
 - Séquenceur (font des boucles)
 - Instruments acoustiques
 - Objets sonores
-
+- (teenage engeneer : OP-1, elektron : digitakt, tenori-on, Sony pcm D100)
