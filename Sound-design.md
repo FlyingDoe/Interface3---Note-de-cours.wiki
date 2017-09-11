@@ -41,7 +41,7 @@ Dans les studio d'enregistrement, on utilise rarement cette échelle commun. À 
 
 En théorie, 2 x plus fort, c'est 6 dB (= pression du son 2 x plus forte). Mais l'oreille ne perçoit réellement le son comme 2 x plus fort qu'après 10 db.
 
-
+*Qu'est ce qui caractérise une onde ?*
 Le son est une onde,
 - période t
 - amplitude A
@@ -54,3 +54,9 @@ Au delà de 20 kHz, on passe dans les ultrasons. Nous ne les entendons pas, mais
 En deçà de 50 Hz, infrasons/infra-basses. On ne les entend pas, mais on les ressent physiquement, ce qui peut être très désagréable (vomissement, voire même blessures internes).
 
 440 Hz, c'est le là de référence utilisé pour accorder les instruments.
+
+
+En son, tout particulièrement en Sound Design, on évite les sinusoïde parfaite, car d'un point de vue sonore, elles ne sont pas très intéressantes. En revanche, le son composé de plusieurs sinusoïdes devient intéressant. On peut analyser se son par son spectrogramme, et comment un son évolue en fonction du temps.
+
+*Qu'est ce qu'on bruit (≠ son)?* Un son qui va aller sur toutes les fréquences, de manière aléatoire. Il existe de nombreuses définition de différents type de son (bruit blanc, bruit rose, etc.).
+
