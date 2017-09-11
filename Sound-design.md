@@ -1,3 +1,5 @@
+_Page en cours de rédaction_
+
 # Aspect pratique
 ```
 11/09 PM (I3) Théorie
@@ -75,7 +77,7 @@ Ensuite, il faut penser à amplifier le signal, car les vibration captée ne son
 ## Numérisation du son
 **1) Échantillonnage (ou "sampling"):** On numérise le son. En analogique/réel, le son varie de manière continue. en numérique, on dispose d'un ensemble de point. Échantillonner, c'est mesure la valeur de l'amplitude à un temps donné. Il est donc important d'échantillonner à une bonne fréquence pour ne pas perdre d'information.
 
-**2) Fréquence:**Il faut au minimum 2 x la fréquence maximale enregistrée, c.à.d. 40 kHz (en pratique, 44.1 kHz). En dessous, la qualité de son se dégrade (ex : communication GSM). En studio, on enregistre à minimum 48 kHz, idéalement 96 kHz, et certains vont jusque 192 kHz. Lorsque l'on choisi sa fréquence d'enregistrement, il fout penser à qui est destiné le fichier : si c'est pour un jeu vidéo de base, 48 kHz est suffisant, puisque il sera diffusé sur des écouteurs/baffles basiques/un peu naze.
+**2) Fréquence:** Il faut au minimum 2 x la fréquence maximale enregistrée, c.à.d. 40 kHz (en pratique, 44.1 kHz). En dessous, la qualité de son se dégrade (ex : communication GSM). En studio, on enregistre à minimum 48 kHz, idéalement 96 kHz, et certains vont jusque 192 kHz. Lorsque l'on choisi sa fréquence d'enregistrement, il fout penser à qui est destiné le fichier : si c'est pour un jeu vidéo de base, 48 kHz est suffisant, puisque il sera diffusé sur des écouteurs/baffles basiques/un peu naze.
 
 **3) Résolution:** 48 kHz, 24 bits de résolution.
 
@@ -84,3 +86,5 @@ Ensuite, il faut penser à amplifier le signal, car les vibration captée ne son
 **5) Sauvegarde:**  elle se fait en général en format AIFF/WAV, qui sont non compressés. Il est possible ensuite de compresser en FLAC sans perdre d'information (facteur de compression 2 ou 4, plus si le son est très pur). Enfin, le MP3 comprime très fort, sans perdre _trop_ d'information. Mais ! Qui dit compression dit décompression, ce qui prend du temps de calcul durant le jeu.
 
 **6) Restitution:** il faut d'abord le reconvertir de digital vers analogique. Le DAC sort un signal analogique faible, qui passe dans un ampli, avant d'être envoyé vers une sortie audio (casque, baffle).
+
+L'important dans tout ceci est la qualité de la chaîne. La qualité sonore est toujours nivelée par le bas. Il est inutile d'avoir un micro de qualité professionnelle si c'est pour que l'ampli ruine la qualité du signal. Or, chacun de des composant de bonne qualité coûte un minimum de 1000€ pièce !
