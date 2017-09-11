@@ -15,7 +15,6 @@ donc dans le pragma on rajoute `vertex:vert` et `alpha:fade`
 #pragma surface surf Standard fullforwardshadows vertex:vert alpha:fade
 ```
 
-
 propriétés  : pas besoin de la texture principale `_MainTex`, de la brillance `_Glossiness` ni de l'effet métal `_Metallic`. Nous mettons la couleur en HDR, et on rajoute un Fresnel.
 ```
 [HDR]_Color ("Color", Color) = (1,1,1,1)
@@ -31,7 +30,6 @@ float3 viewDir;
 float4 screenPos;
 float eyeDepth;
 ```
-
 
 Nous créons un vertex shader :
 ```
