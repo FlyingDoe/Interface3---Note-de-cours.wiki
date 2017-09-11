@@ -8,24 +8,24 @@ On désactive le culling ( à placer juste après `LOD 200`)
 Cull off
 ```
 
-On va avoir besoin du vertex shader pour pouvoir accéder au Z buffer.
+On va avoir besoin du vertex shader pour pouvoir accéder au Z buffer, ainsi que de savoir gérer la transparence.
 
-donc dans le pragme on rajoute `vertex:vert` et `alpha:fade`
+donc dans le pragma on rajoute `vertex:vert` et `alpha:fade`
 ```
 #pragma surface surf Standard fullforwardshadows vertex:vert alpha:fade
 ```
 
 
-prépriété  : pas besoin de `_MainTex`, `_Glossiness`, `_Metallic`. Color en HDR, et on rajoute un Fresnel
+propriétés  : pas besoin de la texture principale `_MainTex`, de la brillance `_Glossiness` ni de l'effet métal `_Metallic`. Nous mettons la couleur en HDR, et on rajoute un Fresnel.
 ```
 [HDR]_Color ("Color", Color) = (1,1,1,1)
 _FresnelPower("Fresnel Power", Range(0.2, 3)) = 1.0
 ```
 
-On peut donc retirer `sampler2D _MainTex;`, `half _Glossiness;` et `half _Metallic;`, ainsi `float2 uv_MainTex;` que dans le `struct Input`.
+Nous pouvons donc retirer les variables `sampler2D _MainTex;`, `half _Glossiness;` et `half _Metallic;`, ainsi `float2 uv_MainTex;` dans le `struct Input`.
 
 
-dans `Input` on rajoute la direction de la caméra et la position de l'écran, qui sont des variable standard, ainsi que la distance à la caméra, à calculer plus tard :
+dans `Input` nous rajoutons la direction de la caméra et la position de l'écran, qui sont des variable standard, ainsi que la distance à la caméra, à calculer plus tard :
 ```
 float3 viewDir;
 float4 screenPos;
@@ -33,7 +33,7 @@ float eyeDepth;
 ```
 
 
-on rajoute un vertex shader
+Nous créons un vertex shader :
 ```
 void vert(inout appdata_full v, out Input) { }
 ```
@@ -45,8 +45,7 @@ COMPUTE_EYEDEPTH(o.eyeDepth);
 ```
 
 
-SURFACE
-on effat tout et on ramplace
+Dans le surface shader, nous effaçons tout, et remplaçons par :
 ```
 float fresnel = 1.0 - abs(dot(o.Normal, normalize(IN.viewDir.xyz)));
 fresnel = pow(fresnel, _FresnelPower);
@@ -60,7 +59,7 @@ Et hop orbe d'effet !
 
 Mais pas d'effet de pénétration d'objet.
 
-on rajoute
+on rajoute dans les variables
 ```
 sampler2D_float _CameraDepthTexture;
 float4 _CameraDepthTexture_TexelSize;
@@ -72,8 +71,7 @@ on rajoute une propriété
 _InvertFade("Soft edge factor", Range(0.01, 10)) = 1.0
 ```
 
-dans surf on ajoute
-
+Et dans le surface shader nous rajoutons :
 ```
 float rawZ = SAMPLE_DEPTH_TEXTURE_PROJ(_CameraDepthTexture, UNITY_PROJ_COORD(IN.screenPos));// macro toute faite, permet de savoir la valeur du Zbuffer à ce point là, mais ici valur brute, à transformer en valeur exploitable, cad une distance
 float sceneZ = LinearEyeDepth(rawZ); // distance de ce qui a déjà été rendu en coordonées linéaire exploitable
