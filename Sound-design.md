@@ -121,4 +121,18 @@ Création de sons de manière digitale.
 6) Reverb : crée de la réverbération. attention en pas en abuser.
 7) DeEsser : diminuer les sons sifflant et plausibles ("s" et "p"), à mettre sur les voix.
 
-## Montage
+## Montage & mixage
+
+### Logiciels
+- Digital Audio Workstation ([Reaper](https://www.reaper.fm/))
+- Plugins (effets & synthèse ajoutés au DAW)
+- Synthétiseurs (ajoutés au DAW)
+- Sampler (on part d'un sample qu'on joue a différentes fréquence)
+
+### Matériel
+- BeatBox
+- Synthétiseurs
+- Séquenceur (font des boucles)
+- Instruments acoustiques
+- Objets sonores
+
