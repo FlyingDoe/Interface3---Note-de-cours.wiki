@@ -56,7 +56,7 @@ Le son est une onde,
 - amplitude A
 - fréquence = 1/t Hz (1 Hertz = 1 battement / seconde)
 
-Les fréquence audibles vont +/- de [50 Hz à 20 000 Hz](https://youtu.be/qNf9nzvnd1k?t=2m12s). La fréquence maximum baisse pour chacun avec l'âge.
+Les fréquence audibles vont +/- de [50 Hz à 20 000 Hz](https://youtu.be/qNf9nzvnd1k). La fréquence maximum baisse pour chacun avec l'âge.
 
 
 Au delà de 20 kHz, on passe dans les ultrasons. Nous ne les entendons pas, mais beaucoup d'autres animaux les entendent et les utilisent pour communiquer.
