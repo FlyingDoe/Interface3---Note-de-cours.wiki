@@ -79,4 +79,4 @@ Ensuite, il faut penser à amplifier le signal, car les vibration captée ne son
 
 **3) Résolution** 48 kHz, 24 bits de résolution.
 
-**4) Quantification**
+**4) Quantification** morceau de 1 minutes (= 60 secondes), à 48 kHZ, à 24 bits (3 octets), en stéréo (double entrée), ce qui fait 60 \* 48 000 \* 3 \*2 = 17 Mo / minutes.
