@@ -98,8 +98,27 @@ Un signal déphasé, est un signal légèrement décalé.
 
 Cela permet, en association avec l'amplitude, de jouer sur la spatialisation gauche-droite. En jouant sur les basses-aigus, on peut donner l'illusion avant-arrière.
 
-La phase pose problème lorsque le déphasage est égal à la moitié de la période, les sons s'annulent.
+La phase pose problème lorsque le déphasage est égal à la moitié de la période, les sons s'annulent. Ceci peut être exploité pour supprimer les sons parasites.
 
 ![Signaux déphasés](https://upload.wikimedia.org/wikipedia/commons/c/c8/Sinus_en_opos_phase.gif)
 
 
+## Synthèse de sons
+Création de sons de manière digitale.
+
+1) Additive : sources sonores (généralement sinusoïdales), que l'on combine (ex : son d'orgue).
+2) FM : Modulation de fréquence. Modification très rapide de la fréquence sur une seule sinusoïde.
+3) Soustractive : on prend un son trop riche, et on en retire. On prend un bruit blanc et on lui rajoute des filtre.
+4) Granulaire : se base sur un sample, dont on va lire un tout petit morceau, ce qui crée un nouveau son (ex : électricité).
+5) Sample : on prend une source analogie, et on retravaille ce qui existe déjà.
+
+## Effets
+1) Filtres/EQ : on booste/réduit les aigus/basses.
+2) Compresseur : diminue le son quand ça va trop fort.
+3) Limiteur : empêche le son de dépasser un certain volume (idéal pour protéger vos oreilles & enceintes).
+4) Noise Gate : en dessous d'un certain niveau, il met le niveau à zéro (utile pour l'enregistrement de voix).
+5) Delay : son répété avec un décalage et plus faible (ex : écho à la montagne).
+6) Reverb : crée de la réverbération. attention en pas en abuser.
+7) DeEsser : diminuer les sons sifflant et plausibles ("s" et "p"), à mettre sur les voix.
+
+## Montage
