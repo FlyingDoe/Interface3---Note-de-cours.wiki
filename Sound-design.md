@@ -93,10 +93,13 @@ L'important dans tout ceci est la qualité de la chaîne. La qualité sonore est
 **Problème de phase**
 
 Un signal déphasé, est un signal légèrement décalé.
+
 ![Signaux déphasés](https://upload.wikimedia.org/wikipedia/commons/d/d5/Sinus_dephase_90.gif)
+
 Cela permet, en association avec l'amplitude, de jouer sur la spatialisation gauche-droite. En jouant sur les basses-aigus, on peut donner l'illusion avant-arrière.
 
 La phase pose problème lorsque le déphasage est égal à la moitié de la période, les sons s'annulent.
+
 ![Signaux déphasés](https://upload.wikimedia.org/wikipedia/commons/c/c8/Sinus_en_opos_phase.gif)
 
 
