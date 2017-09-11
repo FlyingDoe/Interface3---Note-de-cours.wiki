@@ -88,3 +88,15 @@ Ensuite, il faut penser à amplifier le signal, car les vibration captée ne son
 **6) Restitution:** il faut d'abord le reconvertir de digital vers analogique. Le DAC sort un signal analogique faible, qui passe dans un ampli, avant d'être envoyé vers une sortie audio (casque, baffle).
 
 L'important dans tout ceci est la qualité de la chaîne. La qualité sonore est toujours nivelée par le bas. Il est inutile d'avoir un micro de qualité professionnelle si c'est pour que l'ampli ruine la qualité du signal. Or, chacun de des composant de bonne qualité coûte un minimum de 1000€ pièce !
+
+
+**Problème de phase**
+
+Un signal déphasé, est un signal légèrement décalé.
+![Signaux déphasés](https://upload.wikimedia.org/wikipedia/commons/d/d5/Sinus_dephase_90.gif)
+Cela permet, en association avec l'amplitude, de jouer sur la spatialisation gauche-droite. En jouant sur les basses-aigus, on peut donner l'illusion avant-arrière.
+
+La phase pose problème lorsque le déphasage est égal à la moitié de la période, les sons s'annulent.
+![Signaux déphasés](https://upload.wikimedia.org/wikipedia/commons/c/c8/Sinus_en_opos_phase.gif)
+
+
