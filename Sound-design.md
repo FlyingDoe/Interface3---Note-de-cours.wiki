@@ -10,8 +10,8 @@
 ```
 
 ISIB 
-Rue Royale 150,
-1000 Bruxelles
+[Rue Royale 150,
+1000 Bruxelles](https://www.google.be/maps/place/Rue+Royale+150,+1000+Bruxelles/@50.8504903,4.3657228,123a,35y,266.4h,45t/data=!3m1!1e3!4m5!3m4!1s0x47c3c37e8c1ae4c3:0xc3a3fe0388b3ff34!8m2!3d50.8505269!4d4.3642391)
 (STIB arrêt Congrès)
 
 sur la gauche, escalier qui descendent, cafétéria, attendre là.
@@ -40,3 +40,10 @@ L'unité de mesure du volume sonore est le décibel (dB). Le volume se calcule p
 Dans les studio d'enregistrement, on utilise rarement cette échelle commun. À la place, on fixe le 0 dB au son de référence que l'on souhaite. Par exemple, en son numérique, on fixe à 0 db le son _maximum_, et l'échelle devient uniquement négative.
 
 En théorie, 2 x plus fort, c'est 6 dB (= pression du son 2 x plus forte). Mais l'oreille ne perçoit réellement le son comme 2 x plus fort qu'après 10 db.
+
+
+Le son est une onde,
+
+- période t
+- amplitude A
+- fréquence = 1/t
