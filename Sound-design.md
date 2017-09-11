@@ -60,3 +60,10 @@ En son, tout particulièrement en Sound Design, on évite les sinusoïde parfait
 
 *Qu'est ce qu'on bruit (≠ son)?* Un son qui va aller sur toutes les fréquences, de manière aléatoire. Il existe de nombreuses définition de différents type de son (bruit blanc, bruit rose, etc.).
 
+Comme en peinture, on peut travailler de manière additive ou de manière soustractive.
+
+## Capture de sons
+La première étape est de capturer la vibration du son.
+- *Microphone* : il existe de nombreux type de micro, marques et modèle, qui ne donneront pas du tout le même rendu.
+- *Piezzo*: 2 pastilles collées l'une sur l'autre, reliées par un fil électrique et isolées. Lors des vibrations, il va y avoir une déférence de potentiel, mesurable. C'est très efficace pour enregistrer le son dans l'eau, sur des rails de train, les tables, etc.
+Problème, même quand il n'y a pas de bruit, ils vont vibrer un peu, ce qui va causer un bruit. Pour éviter cela, il faut s'assurer d'avoir un rapport signal/bruit très élevé, afin de le bruit soit caché par le signal enregistré.
