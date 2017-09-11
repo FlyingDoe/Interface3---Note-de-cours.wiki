@@ -41,11 +41,12 @@ Dans les studio d'enregistrement, on utilise rarement cette échelle commun. À 
 
 En théorie, 2 x plus fort, c'est 6 dB (= pression du son 2 x plus forte). Mais l'oreille ne perçoit réellement le son comme 2 x plus fort qu'après 10 db.
 
-*Qu'est ce qui caractérise une onde ?*
+**Qu'est ce qui caractérise une onde ?**
 Le son est une onde,
 - période t
 - amplitude A
 - fréquence = 1/t Hz (1 Hertz = 1 battement / seconde)
+
 Les fréquence audible vont +/- de 50 Hz à 20 000 Hz. La fréquence maximum baisse pour chacun avec l'âge.
 
 
@@ -58,7 +59,7 @@ En deçà de 50 Hz, infrasons/infra-basses. On ne les entend pas, mais on les re
 
 En son, tout particulièrement en Sound Design, on évite les sinusoïde parfaite, car d'un point de vue sonore, elles ne sont pas très intéressantes. En revanche, le son composé de plusieurs sinusoïdes devient intéressant. On peut analyser se son par son spectrogramme, et comment un son évolue en fonction du temps.
 
-*Qu'est ce qu'on bruit (≠ son)?* Un son qui va aller sur toutes les fréquences, de manière aléatoire. Il existe de nombreuses définition de différents type de son (bruit blanc, bruit rose, etc.).
+**Qu'est ce qu'on bruit (≠ son)?** Un son qui va aller sur toutes les fréquences, de manière aléatoire. Il existe de nombreuses définition de différents type de son (bruit blanc, bruit rose, etc.).
 
 Comme en peinture, on peut travailler de manière additive ou de manière soustractive.
 
@@ -66,4 +67,5 @@ Comme en peinture, on peut travailler de manière additive ou de manière soustr
 La première étape est de capturer la vibration du son.
 - *Microphone* : il existe de nombreux type de micro, marques et modèle, qui ne donneront pas du tout le même rendu.
 - *Piezzo*: 2 pastilles collées l'une sur l'autre, reliées par un fil électrique et isolées. Lors des vibrations, il va y avoir une déférence de potentiel, mesurable. C'est très efficace pour enregistrer le son dans l'eau, sur des rails de train, les tables, etc.
-Problème, même quand il n'y a pas de bruit, ils vont vibrer un peu, ce qui va causer un bruit. Pour éviter cela, il faut s'assurer d'avoir un rapport signal/bruit très élevé, afin de le bruit soit caché par le signal enregistré.
+
+Problème, même quand il n'y a pas de bruit, ils vont vibrer un peu, ce qui va causer un bruit. Pour éviter cela, il faut s'assurer d'avoir un rapport signal/bruit très élevé, afin de le bruit soit caché par le signal enregistré. Pour cela, il faut **se placer extrêmement près de la source**.
