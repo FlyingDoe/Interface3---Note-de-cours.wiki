@@ -21,7 +21,7 @@ propriétés  : pas besoin de la texture principale `_MainTex`, de la brillance 
 _FresnelPower("Fresnel Power", Range(0.2, 3)) = 1.0
 ```
 
-Nous pouvons donc retirer les variables `sampler2D _MainTex;`, `half _Glossiness;` et `half _Metallic;`, ainsi `float2 uv_MainTex;` dans le `struct Input`.
+Nous pouvons donc retirer les variables de texture, de brillance et de métal, ainsi que la map uv de la texture dans le `struct Input`.
 
 
 dans `Input` nous rajoutons la direction de la caméra et la position de l'écran, qui sont des variable standard, ainsi que la distance à la caméra, à calculer plus tard :
