@@ -73,3 +73,7 @@ Problème, même quand il n'y a pas de bruit, ils vont vibrer un peu, ce qui va 
 Ensuite, il faut penser à amplifier le signal, car les vibration captée ne sont pas assez fortes pour être exploitables. Il est important d'avoir un bon amplificateur, c.à.d. qui n'amplifie que le signal, sans amplifier le bruit, et sans rajouter de bruit de lui même.
 
 ## Numérisation du son
+**1) Échantillonnage (ou "sampling")** On numérise le son. En analogique/réel, le son varie de manière continue. en numérique, on dispose d'un ensemble de point. Échantillonner, c'est mesure la valeur de l'amplitude à un temps donné.
+2) Fréquence
+3) Résolution
+4) Quantification
