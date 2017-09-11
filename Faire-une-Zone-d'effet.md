@@ -64,7 +64,7 @@ on rajoute dans les variables
 sampler2D_float _CameraDepthTexture;
 float4 _CameraDepthTexture_TexelSize;
 ```
-Texel = Texure Element
+=> Texel = Texure Element
 
 on rajoute une propriété 
 ```
@@ -72,16 +72,35 @@ _InvertFade("Soft edge factor", Range(0.01, 10)) = 1.0
 ```
 
 Et dans le surface shader nous rajoutons :
+
+Vient ensuite le vertex shader. Nous allons utiliser plusieurs macros fournies par Unity, afin de se simplifier la vie. Nous allons d'abord obtenir la valeur brute du Z buffer, que nous allons ensuite linéariser pour obtenir une distance. Nous récupérons ensuite la distance de à la caméra, et nous calculons le fade, afin d'avoir une transition progressive pour l'alpha.
 ```
-float rawZ = SAMPLE_DEPTH_TEXTURE_PROJ(_CameraDepthTexture, UNITY_PROJ_COORD(IN.screenPos));// macro toute faite, permet de savoir la valeur du Zbuffer à ce point là, mais ici valur brute, à transformer en valeur exploitable, cad une distance
-float sceneZ = LinearEyeDepth(rawZ); // distance de ce qui a déjà été rendu en coordonées linéaire exploitable
-//on récupère la distance à la caméra
+float rawZ = SAMPLE_DEPTH_TEXTURE_PROJ(_CameraDepthTexture, UNITY_PROJ_COORD(IN.screenPos));
+float sceneZ = LinearEyeDepth(rawZ); 
 float camDist = IN.eyeDepth;
 float fade = 1.0 - saturate((sceneZ - camDist) * _InvertFade); // saturate = clamp entre 0 et 1
 ```
 
-et on modifie alpha
+et nous modifions la valeur de alpha;
 
 ```
 o.Alpha = max(fresnel, fade); // on combine les deux
 ```
+
+ET HOP
+***
+Et si on veut faire un intérieur/ extérieur au valume?
+
+propriété et variables
+```
+[HDR]_BackColor ("Color", Color) = (1,1,1,1)
+```
+
+et on change les émissions en : 
+```
+o.Emission = lerp(_Color, _BackColor, step(NdotV, 0));
+```
+
+mais c'est moche !
+
+Donc, le faire en deux passe.
