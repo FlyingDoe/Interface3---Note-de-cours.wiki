@@ -1,6 +1,7 @@
 # Unity
 ## Theory
 - [Shaders](../wiki/Shaders)
+- [Sound design](../wiki/Sound-design)
 ## Useful
 ### C#
 
