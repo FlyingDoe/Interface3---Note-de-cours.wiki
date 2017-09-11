@@ -79,4 +79,4 @@ Ensuite, il faut penser à amplifier le signal, car les vibration captée ne son
 
 **3) Résolution** 48 kHz, 24 bits de résolution.
 
-**4) Quantification** morceau de 1 minutes (= 60 secondes), à 48 kHZ, à 24 bits (3 octets), en stéréo (double entrée), ce qui fait 60 \* 48 000 \* 3 \*2 = 17 Mo / minutes.
+**4) Quantification** morceau de 1 minutes (= 60 secondes), à 48 kHZ, à 24 bits (3 octets), en stéréo (double entrée), ce qui fait 60 \* 48 000 \* 3 \*2 = 17 Mo / minutes. La sauvegarde de morceau se fait en général en format AIFF/WAV, qui sont non compressés. Il est possible ensuite de compresser en FLAC sans perdre d'information (facteur de compression 2 ou 4, plus si le son est très pur). Enfin, le MP3 comprime très fort, sans perdre _trop_ d'information. Mais ! Qui dit compression dit _dé_compression, ce qui prend du temps de calcul.
