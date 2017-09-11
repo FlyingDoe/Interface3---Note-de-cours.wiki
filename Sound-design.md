@@ -34,3 +34,9 @@ L'unité de mesure du volume sonore est le décibel (dB). Le volume se calcule p
 
 ![échelle de dB](http://staloa.free.fr/images/bruit.jpg)
 
+80-90 dB commence à être inconfortable. Au delà de 100 db, le son devient douloureux, 120 db dangereux, 140 dB lésions immédiates et irréversibles.
+
+
+Dans les studio d'enregistrement, on utilise rarement cette échelle commun. À la place, on fixe le 0 dB au son de référence que l'on souhaite. Par exemple, en son numérique, on fixe à 0 db le son _maximum_, et l'échelle devient uniquement négative.
+
+En théorie, 2 x plus fort, c'est 6 dB (= pression du son 2 x plus forte). Mais l'oreille ne perçoit réellement le son comme 2 x plus fort qu'après 10 db.
