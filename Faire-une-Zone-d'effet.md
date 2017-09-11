@@ -8,12 +8,7 @@ On désactive le culling ( à placer juste après `LOD 200`)
 Cull off
 ```
 
-On va avoir besoin du vertex shader pour pouvoir accéder au Z buffer, ainsi que de savoir gérer la transparence.
-
-donc dans le pragma on rajoute `vertex:vert` et `alpha:fade`
-```
-#pragma surface surf Standard fullforwardshadows vertex:vert alpha:fade
-```
+On va avoir besoin du vertex shader pour pouvoir accéder au Z buffer, ainsi que de savoir gérer la transparence. Nous rajoutons donc dans les pragma `vertex:vert` et `alpha:fade`.
 
 propriétés  : pas besoin de la texture principale `_MainTex`, de la brillance `_Glossiness` ni de l'effet métal `_Metallic`. Nous mettons la couleur en HDR, et on rajoute un Fresnel.
 ```
