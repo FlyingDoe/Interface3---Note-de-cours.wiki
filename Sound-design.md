@@ -69,3 +69,7 @@ La première étape est de capturer la vibration du son.
 - *Piezzo*: 2 pastilles collées l'une sur l'autre, reliées par un fil électrique et isolées. Lors des vibrations, il va y avoir une déférence de potentiel, mesurable. C'est très efficace pour enregistrer le son dans l'eau, sur des rails de train, les tables, etc.
 
 Problème, même quand il n'y a pas de bruit, ils vont vibrer un peu, ce qui va causer un bruit. Pour éviter cela, il faut s'assurer d'avoir un rapport signal/bruit très élevé, afin de le bruit soit caché par le signal enregistré. Pour cela, il faut **se placer extrêmement près de la source**.
+
+Ensuite, il faut penser à amplifier le signal, car les vibration captée ne sont pas assez fortes pour être exploitables. Il est important d'avoir un bon amplificateur, c.à.d. qui n'amplifie que le signal, sans amplifier le bruit, et sans rajouter de bruit de lui même.
+
+## Numérisation du son
