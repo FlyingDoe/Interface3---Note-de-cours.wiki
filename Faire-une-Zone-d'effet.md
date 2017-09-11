@@ -38,10 +38,10 @@ on rajoute un vertex shader
 void vert(inout appdata_full v, out Input) { }
 ```
 
-Dans celui ci 
+Dans celui ci, on passe le type de la texture et le nom où elle est stockée, et on calcule la distance à la caméra :
 ```
-UNITY_INITIALIZE_OUTPUT(Input, o); // on lui pass le type de la structure, et la variable où c'est stocké
-COMPUTE_EYEDEPTH(o.eyeDepth); // on calcule eyedetph
+UNITY_INITIALIZE_OUTPUT(Input, o);
+COMPUTE_EYEDEPTH(o.eyeDepth);
 ```
 
 
@@ -67,5 +67,23 @@ float4 _CameraDepthTexture_TexelSize;
 ```
 Texel = Texure Element
 
+on rajoute une propriété 
+```
+_InvertFade("Soft edge factor", Range(0.01, 10)) = 1.0
+```
 
+dans surf on ajoute
 
+```
+float rawZ = SAMPLE_DEPTH_TEXTURE_PROJ(_CameraDepthTexture, UNITY_PROJ_COORD(IN.screenPos));// macro toute faite, permet de savoir la valeur du Zbuffer à ce point là, mais ici valur brute, à transformer en valeur exploitable, cad une distance
+float sceneZ = LinearEyeDepth(rawZ); // distance de ce qui a déjà été rendu en coordonées linéaire exploitable
+//on récupère la distance à la caméra
+float camDist = IN.eyeDepth;
+float fade = 1.0 - saturate((sceneZ - camDist) * _InvertFade); // saturate = clamp entre 0 et 1
+```
+
+et on modifie alpha
+
+```
+o.Alpha = max(fresnel, fade); // on combine les deux
+```
