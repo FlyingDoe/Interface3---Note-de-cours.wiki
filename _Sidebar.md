@@ -9,6 +9,7 @@
 - [Effet de Fog](../wiki/Comment-faire-du-Fog)
 - [Effet contours/highlight](../wiki/Faire-des-Highlight-sur-object)
 - [Effet de combustion](../wiki/Effet-de-combustion)
+- [Effet sphère d'effet](../wiki/Faire-une-Zone-d'effet)
 ### Other
 - [EasyProject](https://github.com/FlyingDoe/EasyProject)
 - [Ressources math](../wiki/Ressources-math)
