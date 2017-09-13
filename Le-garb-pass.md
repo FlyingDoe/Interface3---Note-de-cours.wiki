@@ -1,4 +1,4 @@
-# Effet de distorsion
+Effet de distorsion
 (réfraction de la lumière)
 Utilisé pour : cristaux, heat wave au dessus du feu, etc.
 
@@ -28,7 +28,8 @@ Propriété:
 - on ajoute une normal map.
 - on ajoute un float  normal intensity, allant de 0 à 2
 - on ajoute une puissance du fresnel dans un range de 0.1 à 10, car une puissance 0 c'est égal à 1
-- on ajoute un indice de réfraction allant de 0 à 2
+- on ajoute une intensité de réfraction allant de 0 à 2
+- on ajoute in IOR, ou indice de réfraction
 
 ```
 _Color ("Color", Color) = (1,1,1,1)
@@ -38,12 +39,24 @@ _FresnelPower ("Fresnel power", Range(0.1, 10)) = 1
 _RefractionIntensity ("Refraction intensity", Range(0,2)) = 1
 _Glossiness ("Smoothness", Range(0,1)) = 0.5
 _Metallic ("Metallic", Range(0,1)) = 0.0
+_IOR ("IOR", Range(0.5,3)) = 0.9
 ```
-Et on ajoute les float correspondant dans les variables.
+Et on ajoute les variables correspondantes.
 
 On met le rendu en transparent en modifiant les tags.
 ```
 Tags { "RenderType"="Transparent" "Queue"="Transparent"}
+```
+
+On déclare la grab pass juste avant CGPROGRAM (nommé ou pas)
+```
+GrabPass
+{}
+```
+On déclare les variables
+```
+sampler2D _GrabTexture;
+float4 _GrabTexture_TexelSize;
 ```
 
 On va avoir besoin d'un vertex shader, donc un l'ajoute dans les pragma
@@ -64,13 +77,22 @@ void vert(inout appdata_full, out Input o) // appdata_full c'est toutes les info
 on y fait le unity initialize output,
 UNITY_INITIALIZE_OUTPUT(Input, o); //macro unity pour qu'il remplisse déjà tout ce qu'il peut, cad calculer screenPos, etc.
 
-ensuite on calcule le Wview nous même, donc on doit calculer worldPos
+ensuite on calcule le Wview nous même, donc on doit calculer worldPos (position en coordonnées globales). Pour ce faire, on
 
 
 ```
 UNITY_INITIALIZE_OUTPUT(Input, o); //macro unity pour qu'il remplisse déjà tout ce qu'il peut, cad calculer screenPos, etc.
-			//on calcule le Wview nous même, donc on doit calculer worldPos
-			float3 worldPos = mul(unity_ObjectToWorld, v.vertex).xyz; //unity_ObjectToWorld matrice permettant de passer des coord locales aux coord globales
-			o.Wview = normalize(_WorldSpaceCameraPos - worldPos);
-				//_WorldSpaceCameraPos position de la camera active actuelle
+
+float3 worldPos = mul(unity_ObjectToWorld, v.vertex).xyz; 
+//unity_ObjectToWorld matrice permettant de passer des coord locales aux coord globales
+o.Wview = normalize(_WorldSpaceCameraPos - worldPos);
+//_WorldSpaceCameraPos position de la camera active actuelle
+```
+
+
+Et maintenant, on attaque le surface shader !
+
+première étape, récupérer la normal map, en la scalant avec le `_BumpIntensity`.
+```
+float3 nrm = UnpackScaleNormal(tex2D(_BumpMap, IN.uv_BumpMap), _BumpIntensity);
 ```
