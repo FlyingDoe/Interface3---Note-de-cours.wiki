@@ -1,4 +1,4 @@
-### Morceau de théorie
+# Morceau de théorie
 Effet de distorsion
 (réfraction de la lumière)
 Utilisé pour : cristaux, heat wave au dessus du feu, etc.
@@ -21,7 +21,9 @@ Pour calculer le pourcentage de réflexion vs réfraction, nous allons utiliser 
 Belle eau : utiliser des rouleaux de Gersner et des sinusoïdes. (allez voir le pdf du cours c'est bien fait sérieux)
 
 ***
-### Shader
+# Shaders
+
+## Verre martelé
 
 Aujourd'hui nous allons faire un shader avec un effet de verre martelé, qui aura une structure dessus.
 
@@ -158,3 +160,6 @@ et si on fait un shader supplémentaire qui utilise le même nom pour leur grabp
 ***
 
 et si on veut des zones plus opaques que les autres? il suffit de mettre une texture sur le fresnel.
+
+## Eau
+
