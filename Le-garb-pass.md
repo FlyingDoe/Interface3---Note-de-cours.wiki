@@ -3,7 +3,9 @@ Effet de distorsion
 Utilisé pour : cristaux, heat wave au dessus du feu, etc.
 
 Réflexion et réfraction.
+
 ![réflexion réfraction](https://d2gne97vdumgn3.cloudfront.net/api/file/uYgeYVv2QgmN2KEcmJyC)
+
 au plus un objet est rugueux, au plus le rayon réfléchi sera diffus (ex : bois).
 
 
@@ -77,16 +79,14 @@ void vert(inout appdata_full, out Input o) // appdata_full c'est toutes les info
 on y fait le unity initialize output,
 UNITY_INITIALIZE_OUTPUT(Input, o); //macro unity pour qu'il remplisse déjà tout ce qu'il peut, cad calculer screenPos, etc.
 
-ensuite on calcule le Wview nous même, donc on doit calculer worldPos (position en coordonnées globales). Pour ce faire, on
+ensuite on calcule le Wview nous même, donc on doit calculer `worldPos`, la position en coordonnées globales. Pour ce faire, on multiplie la position en coordonnées locales par `unity_ObjectToWorld`, la matrice permettant de passer des coordonnées locales aux coordonnées globales.
 
+enfin, o.Wview est obtenu en normalisant `_WorldSpaceCameraPos - worldPos`, `_WorldSpaceCameraPos` étant la position de la camera active actuelle.
 
 ```
-UNITY_INITIALIZE_OUTPUT(Input, o); //macro unity pour qu'il remplisse déjà tout ce qu'il peut, cad calculer screenPos, etc.
-
+UNITY_INITIALIZE_OUTPUT(Input, o);
 float3 worldPos = mul(unity_ObjectToWorld, v.vertex).xyz; 
-//unity_ObjectToWorld matrice permettant de passer des coord locales aux coord globales
 o.Wview = normalize(_WorldSpaceCameraPos - worldPos);
-//_WorldSpaceCameraPos position de la camera active actuelle
 ```
 
 
