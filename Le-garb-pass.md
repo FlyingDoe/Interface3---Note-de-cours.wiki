@@ -25,14 +25,15 @@ Aujourd'hui nous allons faire un shader avec un effet de verre martelé, qui aur
 
 On part d'un surface shader.
 
-Propriété:
-- on enlève main tex
-- on ajoute une normal map.
-- on ajoute un float  normal intensity, allant de 0 à 2
-- on ajoute une puissance du fresnel dans un range de 0.1 à 10, car une puissance 0 c'est égal à 1
+Premièrement, nous allons modifier les propriétés en fonction de nos besoins :
+- on enlève la texture principale
+- on ajoute une normal map
+- on ajoute un float d'ntensité de la normale, allant de 0 à 2
+- on ajoute une puissance pour notre futur fresnel dans un range de 0.1 à 10 (car une puissance 0 c'est égal à 1)
 - on ajoute une intensité de réfraction allant de 0 à 2
 - on ajoute in IOR, ou indice de réfraction
 
+Nous obtenons alors :
 ```
 _Color ("Color", Color) = (1,1,1,1)
 _BumpMap ("Normal map (RGB)", 2D) = "bump" {}
@@ -43,37 +44,40 @@ _Glossiness ("Smoothness", Range(0,1)) = 0.5
 _Metallic ("Metallic", Range(0,1)) = 0.0
 _IOR ("IOR", Range(0.5,3)) = 0.9
 ```
-Et on ajoute les variables correspondantes.
+Et nous modifions les variables correspondantes.
+
 
 On met le rendu en transparent en modifiant les tags.
 ```
 Tags { "RenderType"="Transparent" "Queue"="Transparent"}
 ```
 
-On déclare la grab pass juste avant CGPROGRAM (nommé ou pas)
+On déclare la grab pass juste avant CGPROGRAM. entre les accolades, on peut mettre ente guillemts le nom de la passe si on souhaite qu'elle soit nommée (voir avantage d'une passe nommée)
 ```
 GrabPass
 {}
 ```
+
 On déclare les variables
 ```
 sampler2D _GrabTexture;
 float4 _GrabTexture_TexelSize;
 ```
 
-On va avoir besoin d'un vertex shader, donc un l'ajoute dans les pragma
+On va avoir besoin d'un vertex shader, donc un l'ajoute dans les pragma, et on passe en target 5.0.
 
 Dans le `Input` on remplace la texture par la normal map. On y ajoute `worldWormal`, la direction de vue, la position de l'écran (car on accede la une copie du Zbuffer) et ??Wview .
 ```
 float2 uv_BumpMap;
 float3 worldWormal; INTERNAL_DATA
 float viewDir;
-float3 screenPos;
+float4 screenPos;
+float3 Wview;
 ```
 
-On écrit le vertex shader
+On écrit le vertex shader, où `appdata_full` l'ensemble des informations au niveau du vertex buffer.
 ```
-void vert(inout appdata_full, out Input o) // appdata_full c'est toutes les info au niveau du vertex buffer
+void vert(inout appdata_full, out Input o) {} 
 ```
 
 on y fait le unity initialize output,
@@ -92,7 +96,23 @@ o.Wview = normalize(_WorldSpaceCameraPos - worldPos);
 
 Et maintenant, on attaque le surface shader !
 
-première étape, récupérer la normal map, en la scalant avec le `_BumpIntensity`.
+première étape, récupérer la normal map, en la scalant avec le `_BumpIntensity`. Ensuite on calcule le décalage en fonction de la normal map, en interpolant entre l'effet à font (= notmal map) et pas d'effet du tout (0), multipliée par `_GrabTexture_TexelSize.zw` fois un facteur (ici hardcodé à 0.01). Puis, nous calculons les uv réelles, en utilisant la position à l'écran et le décalage que nous venons de calculer. La couleur de background sera la texure grabée, avec les uv calculées. L'albedo est éégale à la couleur. On met l'alpha à 1. On rajoute une émission égale à la couleur de background.
+
 ```
 float3 nrm = UnpackScaleNormal(tex2D(_BumpMap, IN.uv_BumpMap), _BumpIntensity);
+float2 offset = lerp(nrm.xy, 0.0.xx, _IOR) * _GrabTexture_TexelSize.zw * 0.001 ;
+float2 uv = (IN.screenPos.xy / IN.screenPos.w) + offset;
+float backgroundColor = tex2D(_GrabTexture, uv);
+
+o.Albedo = _Color;
+o.Metallic = _Metallic;
+o.Smoothness = _Glossiness;
+o.Alpha = 1;
+o.Emission = backgroundColor;
 ```
+
+Et paf !
+
+***
+
+
