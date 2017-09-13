@@ -11,7 +11,7 @@ au plus l'angle de vue est rasant, au plus il y aura de réflexion. au plus l'an
 
 Pour calculer le pourcentage de réflexion vs réfraction, nous allons utiliser le fresnel.
 
-![reflexion_refraction](../blob/master/Ressources/reflexion_refraction.png)
+![reflexion_refraction.png](../blob/master/Ressources/reflexion_refraction.png?raw=true)
 
 ***
 
