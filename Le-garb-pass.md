@@ -152,3 +152,7 @@ GrabPass
 remplacer `_GrabTexture` par `_GrabTexture2` partout.
 
 et si on fait un shader supplémentaire qui utilise le même nom pour leur grabpass utiliseront la même, ce qui permettra de gagner beaucoup en performances.
+
+***
+
+et si on veut des zones plus opaques que les autres? il suffit de mettre une texture sur le fresnel.
