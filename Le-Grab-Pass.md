@@ -62,7 +62,7 @@ GrabPass
 {}
 ```
 
-On déclare les *variables*
+On déclare les **variables**
 ```
 sampler2D _GrabTexture;
 float4 _GrabTexture_TexelSize;
@@ -79,9 +79,9 @@ float4 screenPos;
 float3 Wview;
 ```
 
-On écrit le *vertex shader*, où `appdata_full` l'ensemble des informations au niveau du vertex buffer.
+On écrit le **vertex shader**, où `appdata_full` l'ensemble des informations au niveau du vertex buffer.
 ```
-void vert(inout appdata_full, out Input o) {} 
+void vert(inout appdata_full v, out Input o) {} 
 ```
 
 on y fait le unity initialize output,
@@ -98,7 +98,7 @@ o.Wview = normalize(_WorldSpaceCameraPos - worldPos);
 ```
 
 
-Et maintenant, on attaque le *surface shader* !
+Et maintenant, on attaque le **surface shader** !
 
 première étape, récupérer la normal map, en la scalant avec le `_BumpIntensity`. Ensuite on calcule le décalage en fonction de la normal map, en interpolant entre l'effet à font (= notmal map) et pas d'effet du tout (0), multipliée par `_GrabTexture_TexelSize.zw` fois un facteur (ici hardcodé à 0.01). Puis, nous calculons les uv réelles, en utilisant la position à l'écran et le décalage que nous venons de calculer. La couleur de background sera la texure grabée, avec les uv calculées. L'albedo est éégale à la couleur. On met l'alpha à 1. On rajoute une émission égale à la couleur de background.
 
