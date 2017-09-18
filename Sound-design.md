@@ -161,3 +161,16 @@ Génération de son avec le système ADSR, pour lequel on peut moduler :
 ![ADSR](https://blog.landr.com/wp-content/uploads/2016/10/ASDR-01.jpg)
 
 Et on le remixe avec d'autres oscillateurs pour enrichir le son.
+
+### Filtre
+Ne laisse passer qu'un certain ensemble de fréquences.
+Généralement, on parle de passe-haut (ne laisse passer que les fréquences hautes), ou passe-bas (ne laisse passer que les fréquences basses).
+
+### Effets
+- *Delay* : prend le son à la sortie et le réinjecte avec un délai
+- *Reverb* : reproduit la réverbération d'un environnement, de manière artificielle
+- ** : 
+
+## de systèse
+- *synthèse granulaire* on prend un sample existant, et on va en lire des morceaux un peut partout
+- *physical model* on génère un son en se basant sur les caractéristique physique d'un instrument existant
