@@ -174,3 +174,6 @@ Généralement, on parle de passe-haut (ne laisse passer que les fréquences hau
 ## de systèse
 - *synthèse granulaire* on prend un sample existant, et on va en lire des morceaux un peut partout
 - *physical model* on génère un son en se basant sur les caractéristique physique d'un instrument existant
+
+
+# Utiliser Reaper
