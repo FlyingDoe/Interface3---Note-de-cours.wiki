@@ -159,3 +159,5 @@ Génération de son avec le système ADSR, pour lequel on peut moduler :
 
 ![Formes d'ondes](http://uenics.evansville.edu/~amr63/equipment/scope/graphics/terminologIl09.gif)
 ![ADSR](https://blog.landr.com/wp-content/uploads/2016/10/ASDR-01.jpg)
+
+Et on le remixe avec d'autres oscillateurs pour enrichir le son.
