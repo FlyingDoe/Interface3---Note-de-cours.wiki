@@ -31,8 +31,11 @@ On sera divisée en 6 groupes de 2 ou 3 personnes.
 ### 4 activités
 
 A1 instrument logiciels (studio photo au -3)
+
 A2 instrument acoustiques & voix (studio son au -3)
+
 A3 génération de son (Tenori-On, iPad, Digitakt, OP1, un ordinateur pour enregistrer le tout) (salle près de la cafetariat au -1)
+
 A4 2 enregistreurs portables (en extérieur)
 
 
