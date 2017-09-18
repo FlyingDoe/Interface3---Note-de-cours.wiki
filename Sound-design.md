@@ -183,3 +183,5 @@ C'est une Digital Audio Workstation (DAW), tel que Protools, Logic, Appleton-liv
 ![Reaper01](../blob/master/Ressources/REAPER1.png?raw=true)
 ![Reaper02](../blob/master/Ressources/REAPER2.png?raw=true)
 ![Reaper03](../blob/master/Ressources/REAPER3.png?raw=true)
+
+Quand la piste est prête, convertir de MIDI vers fichier son : _Item -> Apply track/take FX to item as new take_ pour rendre le fichier exploitable.
