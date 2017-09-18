@@ -31,7 +31,7 @@ On sera divisée en 6 groupes de 2 ou 3 personnes.
 ### 4 activités
 
 A1 instrument logiciels (studio photo au -3)
-A2 instrument acoustiques & voix (studio son)
+A2 instrument acoustiques & voix (studio son au -3)
 A3 génération de son (Tenori-On, iPad, Digitakt, OP1, un ordinateur pour enregistrer le tout) (salle près de la cafetariat au -1)
 A4 2 enregistreurs portables (en extérieur)
 
@@ -148,3 +148,14 @@ Création de sons de manière digitale.
 - Instruments acoustiques
 - Objets sonores
 - (teenage engeneer : OP-1, elektron : digitakt, tenori-on, Sony pcm D100)
+
+# Travail du Reapser
+## de manière additive
+### Oscillateur
+Génération de son avec le système ADSR, pour lequel on peut moduler : 
+- la fréquence entre 50 Hz et 20 kHz
+- la forme des ondes
+- l'amplitude des ondes
+
+![Formes d'ondes](http://uenics.evansville.edu/~amr63/equipment/scope/graphics/terminologIl09.gif)
+![ADSR](https://blog.landr.com/wp-content/uploads/2016/10/ASDR-01.jpg)
