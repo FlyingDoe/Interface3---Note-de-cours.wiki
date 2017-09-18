@@ -177,3 +177,7 @@ Généralement, on parle de passe-haut (ne laisse passer que les fréquences hau
 
 
 # Utiliser Reaper
+## Reaper, qu'est ce que c'est ?
+C'est une Digital Audio Workstation (DAW), tel que Protools, Logic, Appleton-live. Il s'adapte à votre carte audio, contrairement à d'autres DAW.
+
+![Reaper01](../blob/master/Ressources/REAPER1.png?raw=true)
