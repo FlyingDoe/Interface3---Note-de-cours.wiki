@@ -123,9 +123,45 @@ Types de tests :
 2) test d'intégration
 3) test du système de fonctionnalités
 4) test d'acceptation opérationnel (V alpha, V beta)
+5) test d'installation
+6) test de compatibilité
+7) test sanity (= pour voir si tous les anciens bugs ont été corrigées)
+8) test smoke (= pour voir si toutes les fonctionnalités de base fonctionnent)
+9) test de régression (se fait quand des grosses modif ont été faites dans le code)
+10) test d'acceptation (soit un smoke, soit un test fait par le consommateur)
+11) alpha test (= test à petite échelle en interne)
+12) beta test (= test à grande échelle en externe)
+13) test destructif (= faire crasher le jeu)
+14) test de performance (flow testing (flux de donnée)/ volume testing (taille des fichiers))
+15) stress test
+16) test de l'interface
+17) test de localisation
+18) test de conformation (voir si tous les standard légaux sont respectés)
 
-1) test d'installation
-2) test de compatibilité
-3) test sanity (= pour voir si tous les anciens bugs ont été corrigées)
-4) test smoke (= pour voir si toutes les fonctionnalités de base fonctionnent)
-5) test de régression (se fait quand des grosses modif ont été faites dans le code)
+Méthodes de test :
+* méthode de waterfall : met en pause le développement du jeu pendant le test
+
+## Qu'est ce qu'un département de testing
+(c'est pas trop mal payé)
+
+3 types de bug
+Bug A : bug ultra critique (blue screen of death)
+Bug B : bug qui crashent
+Bug C : petits problèmes, glitches
+
+Processus : 
+1) defect tracking system (description, circonstances, etc.)
+2) analyse par le développeur
+3) correction du bug
+4) vérification (= test de régression)
+
+Remarque: tous les bugs ne sont pas transmis au dev (NAB, not a bug, ou si trop difficile a recréer, ou trop sympa pour les speedrun).
+
+4 rôles :
+* producteur(s) du jeu
+* Lead testeur (manager l'équipe de QA testeur, compile les vidéo pour les organisme type Pegi etc.)
+* Testeur
+* SDET (testeur technique, crée le teste utile, et l'environnement où tester cette feature là du jeu)
+
+les tests
+* test de fonctionnalité
