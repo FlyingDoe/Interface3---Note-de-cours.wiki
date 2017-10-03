@@ -9,9 +9,24 @@ _**Pourquoi est-ce utile?**_
 
 Parce que les humains aiment être rassurer par rapport à ce qu'il mange. On a donc envie d'être rassuré par rapport à ce que l'on consomme, avec l'assurance du fabriquant.
 
-Il existe donc des _Manuel d’assurance qualité_. A l’international, les standard sont définie par la norme ISO-xxxx. ([ISO-9000](http://asq.org/learn-about-quality/iso-9000/overview/overview.html) en informatique)
+Il existe donc des _Manuel d’assurance qualité_. A l’international, les standard sont définie par la norme ISO-xxxx. ([ISO-9000](http://asq.org/learn-about-quality/iso-9000/overview/overview.html) en informatique / [Site de ISO](https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/selection_and_use_of_iso_9000_family_of_standards_2016_en.pdf))
 En gros, vous devez faire au mieux avec ce dont vous disposez.
 Être reconnu par les gens du milieu.
 
+
+_**Quelles normes nous intéresse ?**_
+
 En tant que GameDev, on est soumis à plusieurs normes : celles des développeur software, mais aussi celles de l’entreprise commanditant le jeu (ex: Nintendo).
 
+[Site de ISO](https://www.iso.org/home.html)
+
+_**Type de normes**_
+
+spécification
+analyse et essais
+Quality management systems
+
+
+_**Pourquoi se renseigner sur les normes ?**_
+
+Parce que il faut rassurer les investisseurs potentiels (éditeurs, financements publiques, etc.). Cela implique d'avoir un analyste qualité dans l'entreprise.
