@@ -1,3 +1,5 @@
+## Introduction
+
 _**Qu'est-ce que l'assurance qualité ?**_
 
 Donner l'assurance à vos clients que votre produit/service est de qualité.
@@ -9,7 +11,7 @@ _**Pourquoi est-ce utile?**_
 
 Parce que les humains aiment être rassurer par rapport à ce qu'il mange. On a donc envie d'être rassuré par rapport à ce que l'on consomme, avec l'assurance du fabriquant.
 
-Il existe donc des _Manuel d’assurance qualité_. A l’international, les standard sont définie par la norme ISO-xxxx. ([ISO-9000](http://asq.org/learn-about-quality/iso-9000/overview/overview.html) en informatique / [Site de ISO](https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/selection_and_use_of_iso_9000_family_of_standards_2016_en.pdf))
+Il existe donc des _Manuel d’assurance qualité_. A l’international, les standard sont définie par la norme ISO-xxxx ([ISO-9000](http://asq.org/learn-about-quality/iso-9000/overview/overview.html) en informatique / [Site de ISO](https://www.iso.org/files/live/sites/isoorg/files/archive/pdf/en/selection_and_use_of_iso_9000_family_of_standards_2016_en.pdf)) et en Europe le EFQM.
 En gros, vous devez faire au mieux avec ce dont vous disposez.
 Être reconnu par les gens du milieu.
 
@@ -30,3 +32,34 @@ Quality management systems
 _**Pourquoi se renseigner sur les normes ?**_
 
 Parce que il faut rassurer les investisseurs potentiels (éditeurs, financements publiques, etc.). Cela implique d'avoir un analyste qualité dans l'entreprise.
+
+
+_**Comment fidéliser le client ?** (domaine des jeux vidéo)_
+
+Avec une console de jeu. Et en respectant ses engagement qualité.
+
+***
+
+*Référentiel de qualité*
+
+Réglementations (locales). Elles sont actuellement en cours d'élaboration en Europe concernant les jeux vidéo.
+
+
+## Comment créer une charte de qualité :
+
+1) que tous les corps de métier soit représenté dans l'entreprise (scénariste, manager, personnel d'entretient, etc.)
+2) lister les engagements de l'entreprise pour assurer la qualité
+3) lister les action effectuées pour assurer la qualité
+Elle doit être claire, concise (+/- 10 engagements), compréhensible par tous, ne pas contenir de condition de vente ou publicité.
+
+C'est un énorme avantage pour fidéliser le client.
+
+## Certifications
+
+Un organisme **extérieur à l’entreprise** certifie que le service/produit est de qualité suffisante. 
+
+La [CE](https://en.wikipedia.org/wiki/CE_marking) est obligatoire pour la circulation en Europe (ceci n'a de sens que si on vend des jeux en boite), et doivent être refait chaque année.
+
+
+
+
