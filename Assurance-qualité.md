@@ -20,8 +20,6 @@ _**Quelles normes nous intéresse ?**_
 
 En tant que GameDev, on est soumis à plusieurs normes : celles des développeur software, mais aussi celles de l’entreprise commanditant le jeu (ex: Nintendo).
 
-[Site de ISO](https://www.iso.org/home.html)
-
 _**Type de normes**_
 
 spécification
@@ -62,4 +60,33 @@ La [CE](https://en.wikipedia.org/wiki/CE_marking) est obligatoire pour la circul
 
 
 ### Les certifications ISO
+[Site de ISO](https://www.iso.org/home.html)
 
+Méthode de management de la qualité
+
+Les deux plus connues sont la [9001](https://www.iso.org/iso-9001-quality-management.html) (processus au bénéfice du client) et la [14001](https://www.iso.org/iso-14001-environmental-management.html) (management ayant une approche environnementale).
+
+### Autres
+
+Eco label européen 
+Key Mark : Produit ok pour l'Europe
+
+Les certifications doivent être renouvelées tous les 3 ans.
+
+## Le Contrôle qualité
+(se fait sur le produit)
+Est-ce que le produit/service respecte les normes légale/qualité/charte de l'entreprise?
+
+_**Comment ça se fait ?**_
+Avec un contrôleur qualité qui contrôle la qualité des composants et matière premières, la qualité du travail, et la qualité du produit finit. Il rédige ensuite un rapport concernant les problèmes et améliorations possibles.
+
+Chaque produit peut être : 
+* confome
+* non conforme avec possibilité de retouche
+* à détruire
+
+Le contrôle de qualité est (en gros) obligatoire pour les produits exportés (réglementations locales).
+
+## L'audit Qualité
+(se fait sur l'entreprise)
+L'audit peut être externe ou interne.
