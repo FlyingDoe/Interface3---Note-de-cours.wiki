@@ -74,7 +74,9 @@ Key Mark : Produit ok pour l'Europe
 Les certifications doivent être renouvelées tous les 3 ans.
 
 ## Le Contrôle qualité
+
 (se fait sur le produit)
+
 Est-ce que le produit/service respecte les normes légale/qualité/charte de l'entreprise?
 
 _**Comment ça se fait ?**_
@@ -88,5 +90,10 @@ Chaque produit peut être :
 Le contrôle de qualité est (en gros) obligatoire pour les produits exportés (réglementations locales).
 
 ## L'audit Qualité
+
 (se fait sur l'entreprise)
+
 L'audit peut être externe ou interne.
+Audit inter-service (cohésion de groupe), audit d'amélioration (fait par des professionnel, pour aider un service n'atteingant pas ses objectif), audit de sécurité (par des pro,), audit surprise, audit de certification (fait pat ISO et/ou EFQM)
+
+
