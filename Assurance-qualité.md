@@ -97,3 +97,35 @@ L'audit peut être externe ou interne.
 Audit inter-service (cohésion de groupe), audit d'amélioration (fait par des professionnel, pour aider un service n'atteingant pas ses objectif), audit de sécurité (par des pro,), audit surprise, audit de certification (fait pat ISO et/ou EFQM)
 
 
+# Dans l'industrie du jeux vidéo
+
+QA testing
+
+Organismes
+* ISEB
+* ISQTB
+* CFTL
+* CTAL
+* ISQI (qui donne le CAT)
+
+* ASQE
+
+
+## Tests
+1) statique : se fait sans le code, généralement à grande échelle
+2) dynamique : se fait avec le code sous les yeux, avec possibilité de le modifier au fur et à mesure
+
+1) White box : on fait tester par qqun qui s'y connait en code, et sait donc identifier le problème
+2) Black box : on fait tester par des gens n'ayant aucune connaissance en codage, ou en programmation (permet de détecter les erreurs non détectées par les biais des codeurs)
+
+Types de tests : 
+1)
+2) test d'intégration
+3) test du système de fonctionnalités
+4) test d'acceptation opérationnel (V alpha, V beta)
+
+1) test d'installation
+2) test de compatibilité
+3) test sanity (= pour voir si tous les anciens bugs ont été corrigées)
+4) test smoke (= pour voir si toutes les fonctionnalités de base fonctionnent)
+5) test de régression (se fait quand des grosses modif ont été faites dans le code)
