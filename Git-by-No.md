@@ -67,3 +67,10 @@ git flow publish
 
 
 git kraken : GUI git. Plus cool que source tree quand conflict
+
+
+
+
+Si jamais vous avez supprimé un fichier via un commit Git, ou que vous voulez retourner à une version précédente d'un fichier :
+```git checkout ABCD123 -- chemin/vers/le/fichier```
+où ABCD123 est la référence du commit vers lequel vous voulez retourner.
