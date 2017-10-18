@@ -20,8 +20,8 @@ git add *.txt
 git add folder/
 git status (again) # alors git ça en est où -maintenant- ?
 
-git commit -m "blabalbla" (--message) # préparer des changements (ajout/suppression de fichiers) à uploader
-# so tu as oublié de -m il va dans Vim, et il faut faire :q (ou :wq) pour quitter (ou Inser pour entrer le mode Edit, et Escape pour en partir)
+git commit -m "blabalbla" (--message) // préparer des changements (ajout/suppression de fichiers) à uploader
+// so tu as oublié de -m il va dans Vim, et il faut faire :q (ou :wq) pour quitter (ou Inser pour entrer le mode Edit, et Escape pour en partir)
 
 
 git push # upload changes
@@ -36,15 +36,15 @@ git branch -d nomBranch # supprimer la branche nomBranch
 
 dir # liste des objets dans le dossier
 
-# switche de branche avant de push, pas forcément avant de commit?
-# commiter avant de changer de branche, sinon parfois il râle que les changements vont être perdus
-# quand tu switches de branche il change les fichiers sur ton ordi pour mirrorer l'état des branches
+// switche de branche avant de push, pas forcément avant de commit?
+// commiter avant de changer de branche, sinon parfois il râle que les changements vont être perdus
+// quand tu switches de branche il change les fichiers sur ton ordi pour mirrorer l'état des branches
 
 git merge nomBranche # fusionne la branche donnée dans celle dans laquelle tu te trouves
 
 git ignore fileName # ne pas le mettre dans les git status suivants je crois 
 
-# qd conflit: ouvrir le fichier dont il dit qu'il pose problème; le modifier (il met côte à côte les deux versions, tu crée une version finale à partir de ça); add; commit.
+// qd conflit: ouvrir le fichier dont il dit qu'il pose problème; le modifier (il met côte à côte les deux versions, tu crée une version finale à partir de ça); add; commit.
 
 git-flow: (manière de travailler qui marche bien avec git)
 créer des branches:
