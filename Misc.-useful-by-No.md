@@ -99,3 +99,10 @@ exos faits aujourd'hui:
     - faire une boule réfléchissante  
     - faire un plan qui sert de mirroir sans utiliser de réflexion (il faut utiliser une RenderTexture et une deuxième caméra)  
     - faire une balle qui patrouille entre différents points (choisis aléatoirement parmi une liste).  
+
+
+
+------------------
+
+autres trucs random utiles:
+on sait utiliser le navMesh pour contraindre les mouvements de notre player, peu importe la manière dont on le fait se déplacer (nécessite un NavMeshAgent)
