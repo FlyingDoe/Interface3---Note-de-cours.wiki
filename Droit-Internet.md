@@ -11,13 +11,15 @@ Droit à l'oubli: il existe [un formulaire pour demander à Google de supprimer 
 Website:
 * [Women in Refrigerators](http://lby3.com/wir/)
 
-Liste des films de Hippolyte:
-* [American Crime Story](http://www.imdb.com/title/tt2788432/)
+Films:
 * [Pulgasari](http://www.imdb.com/title/tt0089851/)
-* [Invader ZIM](http://www.imdb.com/title/tt0235923/)
 * [D'après une histoire vraie](http://www.imdb.com/title/tt5893264/) Roman Polanski
 * [Catch Me If You Can](http://www.imdb.com/title/tt0264464/)
 * [Le Brio](http://www.imdb.com/title/tt6462462/)
+
+Série:
+* [American Crime Story](http://www.imdb.com/title/tt2788432/)
+* [Invader ZIM](http://www.imdb.com/title/tt0235923/)
 
 Jeux:
 * [lamdaMOO](https://en.wikipedia.org/wiki/LambdaMOO)
