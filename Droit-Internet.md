@@ -4,15 +4,17 @@ point de vue vente de jeux (sur steam, itch, gog) : ce n'est pas au développeur
 
 Droit de jeux video: système de hybride de droits d'auteur (scénario) et brevets (mécanique de jeux).
 
+Droit à l'oubli: lien vers le formulaire pour demander à Google de supprimer les liens vers nos infos persos (dans la rubrique "procédure"): http://droit-finances.commentcamarche.net/faq/39882-formulaire-google-droit-a-l-oubli-adresse-et-mode-d-emploi
 
 ***
 
-Liste des film de Hippolyte:
+Liste des films de Hippolyte:
 * [American Crime Story](http://www.imdb.com/title/tt2788432/)
 * [Pulgasari](http://www.imdb.com/title/tt0089851/)
 * [Invader ZIM](http://www.imdb.com/title/tt0235923/)
 * [D'après une histoire vraie](http://www.imdb.com/title/tt5893264/) Roman Polanski
 * [Catch Me If You Can](http://www.imdb.com/title/tt0264464/)
+* [Le Brio](http://www.imdb.com/title/tt6462462/)
 
 Jeux:
 * [lamdaMOO](https://en.wikipedia.org/wiki/LambdaMOO)
