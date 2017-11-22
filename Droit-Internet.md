@@ -7,9 +7,11 @@ Droit de jeux video: système de hybride de droits d'auteur (scénario) et breve
 Droit à l'oubli: il existe [un formulaire pour demander à Google de supprimer les liens vers nos infos persos](http://droit-finances.commentcamarche.net/faq/39882-formulaire-google-droit-a-l-oubli-adresse-et-mode-d-emploi) (dans la rubrique "procédure")
 
 ***
-Musique & paroles : [SASEM](http://sasem.org)
-Oeuvre littéraire : [SABAM](http://www.sabam.be/en)
-Jeux vidéo : [SOFAM](http://www.sofam.be/fr/home//)
+
+Droits d'auteurs:
+* Musique & paroles : [SASEM](http://sasem.org)
+* Oeuvre littéraire : [SABAM](http://www.sabam.be/en)
+* Jeux vidéo : [SOFAM](http://www.sofam.be/fr/home//)
 
 ***
 
