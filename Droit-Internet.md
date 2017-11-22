@@ -9,17 +9,19 @@ Droit à l'oubli: il existe [un formulaire pour demander à Google de supprimer 
 ***
 
 Website:
-* [Women in Refrigerators](http://lby3.com/wir/)
+* [Women in Refrigerators](http://lby3.com/wir/) : un site sur les destins funestes de femmes dans les comics
 
 Films:
-* [Pulgasari](http://www.imdb.com/title/tt0089851/)
-* [D'après une histoire vraie](http://www.imdb.com/title/tt5893264/) Roman Polanski
-* [Catch Me If You Can](http://www.imdb.com/title/tt0264464/)
-* [Le Brio](http://www.imdb.com/title/tt6462462/)
+* [Pulgasari](http://www.imdb.com/title/tt0089851/): un film fait (co-produit) par Kim Jong-Il 
+* [D'après une histoire vraie](http://www.imdb.com/title/tt5893264/) de Roman Polanski: il a soigneusement évité d'être mentionné au générique
+* [Catch Me If You Can](http://www.imdb.com/title/tt0264464/): un exemple de faussaire qui a eu une peine réduite/annulée pour être employé par un organisme gouvernemental 
+* [Le Brio](http://www.imdb.com/title/tt6462462/): à propos de l'importance de l'éloquence chez les avocats
 * [La stratégie de l'échec](http://www.imdb.com/title/tt0365797/)
 
 Séries:
-* [American Crime Story](http://www.imdb.com/title/tt2788432/)
+* [American Crime Story : The People v. O.J. Simpson](http://www.imdb.com/title/tt2788432/): sur la manière dont marche le système juridique américain
+* [Justice League](http://www.imdb.com/title/tt0974015/): il nous le conseille
+
 
 Dessins animés:
 * [Invader ZIM](http://www.imdb.com/title/tt0235923/)
