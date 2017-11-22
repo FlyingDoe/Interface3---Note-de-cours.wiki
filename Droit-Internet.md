@@ -24,7 +24,7 @@ Séries:
 
 
 Dessins animés:
-* [Invader ZIM](http://www.imdb.com/title/tt0235923/)
+* [Invader ZIM](http://www.imdb.com/title/tt0235923/): satire? humour?
 
 Jeux:
 * [lamdaMOO](https://en.wikipedia.org/wiki/LambdaMOO)
@@ -33,3 +33,6 @@ Jeux:
 * [Hobo](http://armorgames.com/play/2529/hobo) (je ne sais plus pourquoi)
 
 * [Deep Sky Derelicts] (http://store.steampowered.com/app/698640/Deep_Sky_Derelicts/): darkest dungeon dans l'espace
+
+Gens cools:
+* Gail Simone (auteur de comics)
