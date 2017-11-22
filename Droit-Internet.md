@@ -16,3 +16,4 @@ Liste des film de Hippolyte:
 
 Jeux:
 * [lamdaMOO](https://en.wikipedia.org/wiki/LambdaMOO)
+* Le drama dans [EVE online](https://www.rockpapershotgun.com/2017/09/12/eve-online-player-steals-space-station-in-massive-theft/)
