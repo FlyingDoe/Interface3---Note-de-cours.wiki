@@ -17,8 +17,10 @@ Films:
 * [Catch Me If You Can](http://www.imdb.com/title/tt0264464/)
 * [Le Brio](http://www.imdb.com/title/tt6462462/)
 
-Série:
+Séries:
 * [American Crime Story](http://www.imdb.com/title/tt2788432/)
+
+Dessins animés:
 * [Invader ZIM](http://www.imdb.com/title/tt0235923/)
 
 Jeux:
