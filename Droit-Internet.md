@@ -1,4 +1,4 @@
-*Sur internet* : même règle que pour le cinéma (etc), c'est à dire : loi sur la propriété intellectuelle.
+**Sur internet** : même règle que pour le cinéma (etc), c'est à dire : loi sur la propriété intellectuelle.
 
 point de vue vente de jeux (sur steam, itch, gog) : ce n'est pas au développeur mais au distributeur de s'en soucier (Steam, Devolver, etc)
 
@@ -10,3 +10,4 @@ Droit de jeux video: système de hybride de droits d'auteur (scénario) et breve
 Liste des film de Hippolyte:
 * [American Crime Story](http://www.imdb.com/title/tt2788432/)
 * [Pulgasari](http://www.imdb.com/title/tt0089851/)
+
