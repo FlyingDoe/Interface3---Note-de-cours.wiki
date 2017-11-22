@@ -4,7 +4,7 @@ point de vue vente de jeux (sur steam, itch, gog) : ce n'est pas au développeur
 
 Droit de jeux video: système de hybride de droits d'auteur (scénario) et brevets (mécanique de jeux).
 
-Droit à l'oubli: il existe un formulaire pour demander à Google de supprimer les liens vers nos infos persos ([dans la rubrique "procédure"](http://droit-finances.commentcamarche.net/faq/39882-formulaire-google-droit-a-l-oubli-adresse-et-mode-d-emploi))
+Droit à l'oubli: il existe [un formulaire pour demander à Google de supprimer les liens vers nos infos persos](http://droit-finances.commentcamarche.net/faq/39882-formulaire-google-droit-a-l-oubli-adresse-et-mode-d-emploi) (dans la rubrique "procédure")
 
 ***
 
