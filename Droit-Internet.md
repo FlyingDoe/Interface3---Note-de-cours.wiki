@@ -33,6 +33,6 @@ Jeux:
 * [Hobo](http://armorgames.com/play/2529/hobo) (je ne sais plus pourquoi)
 
 * [Deep Sky Derelicts] (http://store.steampowered.com/app/698640/Deep_Sky_Derelicts/): darkest dungeon dans l'espace
-
+* [Hard West](http://store.steampowered.com/app/307670/Hard_West/) Statégie
 Gens cools:
 * Gail Simone (auteur de comics)
