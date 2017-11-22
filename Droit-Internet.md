@@ -12,6 +12,8 @@ Droits d'auteurs:
 * Musique & paroles : [SASEM](http://sasem.org)
 * Oeuvre littéraire : [SABAM](http://www.sabam.be/en)
 * Jeux vidéo : [SOFAM](http://www.sofam.be/fr/home//)
+* Pour être protégé : [SCAM](http://www.scam.be/fr/) et [SACD](http://www.sacd.be/fr/)
+
 
 ***
 
