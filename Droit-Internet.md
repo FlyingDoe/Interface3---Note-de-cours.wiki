@@ -16,7 +16,7 @@ Films:
 * [D'après une histoire vraie](http://www.imdb.com/title/tt5893264/) de Roman Polanski: il a soigneusement évité d'être mentionné au générique
 * [Catch Me If You Can](http://www.imdb.com/title/tt0264464/): un exemple de faussaire qui a eu une peine réduite/annulée pour être employé par un organisme gouvernemental 
 * [Le Brio](http://www.imdb.com/title/tt6462462/): à propos de l'importance de l'éloquence chez les avocats
-* [La stratégie de l'échec](http://www.imdb.com/title/tt0365797/)
+* [La stratégie de l'échec](http://www.imdb.com/title/tt0365797/): a été mis sur youtube sans la musique (mais avec les dialogues) pour éviter les bots de copyright
 
 Séries:
 * [American Crime Story : The People v. O.J. Simpson](http://www.imdb.com/title/tt2788432/): sur la manière dont marche le système juridique américain
