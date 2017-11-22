@@ -29,3 +29,4 @@ Dessins animés:
 Jeux:
 * [lamdaMOO](https://en.wikipedia.org/wiki/LambdaMOO)
 * Le drama dans [EVE online](https://www.rockpapershotgun.com/2017/09/12/eve-online-player-steals-space-station-in-massive-theft/)
+* [Hatred](http://store.steampowered.com/app/341940/Hatred/): un jeu (très médiocre) qui a été interdit puis réautorisé plusieurs fois parce qu'ils n'étaient pas sûr que ce soit moralement bien
