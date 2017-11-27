@@ -1,4 +1,4 @@
-utilisation
+utilisation de Unity 2017.2
 
 ## 1) Prototyping
 Un prototype répond à 1 question : est-ce que un casse-brique-rogue-like c'est fun? Est-ce que Android sait faire tourner ça?
