@@ -89,5 +89,7 @@ public IEnumerator TestPosition()
 ## System test
 
 ### 3) Profiling
+Attention, le profiling dépend énormément de la machine sur laquelle on teste, donc il vaut mieux le faire sur la configuration la plus faible sur laquelle on veut que le jeu soit jouable.
+
 Tester les performance de jeu. Unity `Window > Profiler`
 Le Deep Profiler est à activer/désactiver si on ne veut tester que les fonciton réellement appelées. Profile 2ditor permet de profiler l'éditeur de Unity, à faire si il y a des gros ralentissement dans l'éditeur.
