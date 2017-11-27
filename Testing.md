@@ -45,6 +45,10 @@ Si ensuite on veut vérifier que le joueur a bien le composant Jumper :
 public void PlayerHasJumperComponent()
 {
     GameObject player = GameObject.FindGameObjectWithTag("Player");
+    if (player == null)
+    {
+        Assert.Ignore();
+    }
     Assert.NotNull(player.GetComponent<Jumper>());
 }
 ```
