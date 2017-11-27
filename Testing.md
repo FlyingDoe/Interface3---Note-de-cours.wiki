@@ -31,7 +31,7 @@ Aller dans le menu `Window > Test Runner` pour ouvrir la fenêtre de testing. Cl
 
 Il existe deux types de méthode de test : les `Test` simple, et les `Unity test` s'il y a une coroutine à tester.
 
-Si par exemple on a besoin que dans chaque scène il y a exactement 1 objet avec le tag Player
+Si par exemple on a besoin que dans chaque scène il y a exactement 1 objet avec le tag Player :
 ```
 public void OnlyOnePlayer()
 {
@@ -39,6 +39,16 @@ public void OnlyOnePlayer()
     Assert.AreEqual(1, players.Length);
 }
 ```
+Si ensuite on veut vérifier que le joueur a bien le composant Jumper :
+```
+[Test]
+public void PlayerHasJumperComponent()
+{
+    GameObject player = GameObject.FindGameObjectWithTag("Player");
+    Assert.NotNull(player.GetComponent<Jumper>());
+}
+```
+
 En cliquant sur `Run All`, la fenêtre se mettra à jour, indiquant si les tests sont réussi ou non.
 
 ### System test
