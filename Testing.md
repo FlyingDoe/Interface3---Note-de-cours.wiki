@@ -25,5 +25,21 @@ def test_factoriel():
     assert factoriel(4) == 24
 ```
 
+Unity ne possède des manière de tester en interne que depuis la version 2017.
+
+Aller dans le menu `Window > Test Runner` pour ouvrir la fenêtre de testing. Cliquer sur le bouton `Create editor test`, et il créera un script de test au bon endroit avec tout les import de librairie nécessaire.
+
+Il existe deux types de méthode de test : les `Test` simple, et les `Unity test` s'il y a une coroutine à tester.
+
+Si par exemple on a besoin que dans chaque scène il y a exactement 1 objet avec le tag Player
+```
+public void OnlyOnePlayer()
+{
+    GameObject[] players = GameObject.FindGameObjectsWithTag("Player");
+    Assert.AreEqual(1, players.Length);
+}
+```
+En cliquant sur `Run All`, la fenêtre se mettra à jour, indiquant si les tests sont réussi ou non.
+
 ### System test
 
