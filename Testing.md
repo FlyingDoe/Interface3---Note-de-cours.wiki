@@ -19,6 +19,7 @@ def factoriel(n):
     r=1
     for n in range (1, n+1):
         r *= f
+    return r
 
 def test_factoriel():
     assert factoriel(4) == 24
