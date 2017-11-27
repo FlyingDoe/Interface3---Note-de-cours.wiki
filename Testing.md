@@ -11,11 +11,18 @@ Une fois qu'on code sérieusement, on commence a implémenter des tests: les tes
 ### Unit test (test unitaire)
 Va tester 1 comportement de 1 méthode.
 
-En python il existe la méthode `assert`
+En python il existe la méthode `assert`, dans la libraire `pytest`.
 ```
-def factoriel () [...]
+import pytest
 
-assert factoriel(3) == 6```
+def factoriel(n):
+    r=1
+    for n in range (1, n+1):
+        r *= f
+
+def test_factoriel():
+    assert factoriel(4) == 24
+```
 
 ### System test
 
