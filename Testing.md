@@ -73,6 +73,18 @@ public void JumperAddRigidBody()
     Assert.NotNull(test.GetComponent<Rigidbody>());
 }
 ```
+Si on veut tester que le script fait bien monter l'objet de 10f
+```
+[UnityTest]
+public IEnumerator TestPosition()
+{
+    GameObject test = new GameObject();
+    test.AddComponent<Jumper>();
+    float originalY = test.transform.position.y;
+    yield return new WaitForFixedUpdate();
+    Assert.Greater(test.transform.position.y - originalY, 10);
+}
+```
 
 ## System test
 
